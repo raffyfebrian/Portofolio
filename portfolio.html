@@ -1,0 +1,4613 @@
+﻿<!DOCTYPE html>
+<html lang="id">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Raffy Dwi Febrian — Data • Photographer • Videographer</title>
+  <meta name="description"
+    content="Portofolio Raffy Dwi Febrian — mahasiswa Sistem Informasi dengan keahlian Data Analysis, Fotografi, Videografi, dan Visual Storytelling. 55+ sertifikat dari DQLab, MySkill, Microsoft, dan Huawei ICT Academy.">
+  <meta name="author" content="Raffy Dwi Febrian">
+  <meta name="keywords"
+    content="Raffy Dwi Febrian, Data Analyst, Fotografer, Videografer, Portofolio, Data Science, Photographer, Bangka Belitung">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png">
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Raffy Dwi Febrian — Data • Photographer • Videographer">
+  <meta property="og:description"
+    content="Portofolio pribadi: Data Analysis, Fotografi, Videografi, dan Visual Storytelling. Lihat proyek, sertifikat, dan karya terpilih.">
+  <meta property="og:image" content="favicon.svg">
+  <meta name="twitter:card" content="summary">
+  <meta name="theme-color" content="#091426">
+  <script>
+    (function () {
+      var saved = localStorage.getItem('theme');
+      var theme = saved || (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light');
+      document.documentElement.setAttribute('data-theme', theme);
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+  <style>
+    :root {
+      --surface: #f9f9f9;
+      --surface-container-lowest: #ffffff;
+      --surface-container-low: #f3f3f4;
+      --surface-container: #eeeeee;
+      --surface-container-high: #e8e8e8;
+      --on-surface: #1a1c1c;
+      --on-surface-variant: #45474c;
+      --outline: #75777d;
+      --outline-variant: #c5c6cd;
+      --primary: #091426;
+      --primary-container: #1e293b;
+      --on-primary-container: #8590a6;
+      --secondary-container: #e0e0db;
+      --on-secondary-container: #62635f;
+      --tertiary-fixed: #d3e4fe;
+      --error: #ba1a1a;
+      --accent: #091426;
+      --header-bg: rgba(249, 249, 249, 0.7);
+      color-scheme: light;
+    }
+
+    /* ---------- SCROLL PROGRESS & PRELOADER ---------- */
+    .scroll-progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      height: 3px;
+      width: 0;
+      background: linear-gradient(90deg, var(--primary), #4f46e5);
+      z-index: 10001;
+      transition: width .1s linear;
+    }
+
+    .preloader {
+      position: fixed;
+      inset: 0;
+      z-index: 10002;
+      background: var(--surface);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: opacity .5s ease, visibility .5s ease;
+    }
+
+    .preloader.hidden {
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+    }
+
+    .floating-top {
+      position: fixed;
+      right: 22px;
+      bottom: 22px;
+      z-index: 999;
+      width: 46px;
+      height: 46px;
+      border-radius: 50%;
+      background: var(--primary);
+      color: #fff;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 14px 30px rgba(9, 20, 38, 0.3);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateY(16px);
+      transition: opacity .35s ease, transform .35s ease, visibility .35s ease, background .3s ease;
+      text-decoration: none;
+    }
+
+    .floating-top::before {
+      content: "";
+      position: absolute;
+      inset: -4px;
+      border-radius: 50%;
+      background: conic-gradient(var(--accent) calc(var(--p, 0) * 1%), transparent 0);
+      -webkit-mask: radial-gradient(farthest-side, transparent 74%, #000 78%);
+      mask: radial-gradient(farthest-side, transparent 74%, #000 78%);
+    }
+
+    .floating-top.show {
+      opacity: 1;
+      visibility: visible;
+      transform: translateY(0);
+    }
+
+    .floating-top:hover {
+      background: #4f46e5;
+    }
+
+    .preloader-logo {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 40px;
+      color: var(--primary);
+      letter-spacing: 0.02em;
+      animation: preloaderPulse 1.4s ease-in-out infinite;
+    }
+
+    @keyframes preloaderPulse {
+
+      0%,
+      100% {
+        transform: scale(1);
+        opacity: 1;
+      }
+
+      50% {
+        transform: scale(1.12);
+        opacity: 0.55;
+      }
+    }
+
+    /* ---------- DARK MODE ---------- */
+    [data-theme="dark"] {
+      --surface: #131519;
+      --surface-container-lowest: #1a1d22;
+      --surface-container-low: #1f2227;
+      --surface-container: #262a30;
+      --surface-container-high: #2e3239;
+      --on-surface: #eceeef;
+      --on-surface-variant: #aeb2b9;
+      --outline: #6f737b;
+      --outline-variant: #383c43;
+      --primary: #b9c6db;
+      --primary-container: #24344a;
+      --on-primary-container: #b9c6db;
+      --secondary-container: #2a2b26;
+      --on-secondary-container: #c6c7bf;
+      --tertiary-fixed: #223349;
+      --accent: #9fb7dd;
+      --header-bg: rgba(19, 21, 25, 0.75);
+      color-scheme: dark;
+    }
+
+    html {
+      transition: background-color .35s ease;
+    }
+
+    body,
+    header,
+    .info-card,
+    .skill-card,
+    .proj-card,
+    .cert-card,
+    .ach-card,
+    .gear-card,
+    .blog-card,
+    .mobile-panel,
+    .hero-social a,
+    .field input,
+    .field textarea,
+    .tag,
+    .chip,
+    .cert-date {
+      transition: background-color .35s ease, color .35s ease, border-color .35s ease;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: var(--surface);
+      color: var(--on-surface);
+      font-family: 'Inter', sans-serif;
+      line-height: 1.6;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .font-display {
+      font-family: 'Manrope', sans-serif;
+    }
+
+    .wrap {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 32px;
+    }
+
+    @media (max-width:640px) {
+      .wrap {
+        padding: 0 24px;
+      }
+    }
+
+    .eyebrow {
+      font-size: 12px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: linear-gradient(90deg, var(--primary), #4f46e5);
+      animation: eyebrowGlow 3s ease-in-out infinite;
+    }
+
+    @keyframes eyebrowGlow {
+
+      0%,
+      100% {
+        opacity: 0.5;
+        width: 28px;
+      }
+
+      50% {
+        opacity: 1;
+        width: 44px;
+      }
+    }
+
+    h2.section-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      letter-spacing: -0.01em;
+      font-size: clamp(30px, 4.2vw, 42px);
+      color: var(--accent);
+      margin-bottom: 14px;
+      background: linear-gradient(110deg, var(--accent) 42%, color-mix(in srgb, var(--accent) 60%, #4f46e5) 50%, var(--accent) 58%);
+      background-size: 240% 100%;
+      -webkit-background-clip: text;
+      background-clip: text;
+      -webkit-text-fill-color: transparent;
+      color: transparent;
+      animation: titleShimmer 6s linear infinite;
+    }
+
+    @keyframes titleShimmer {
+      to {
+        background-position: -240% 0;
+      }
+    }
+
+    .section-lede {
+      color: var(--on-surface-variant);
+      font-size: 16px;
+      max-width: 560px;
+      margin-bottom: 56px;
+    }
+
+    section {
+      padding: 96px 0;
+    }
+
+    @media (max-width:640px) {
+      section {
+        padding: 64px 0;
+      }
+    }
+
+    /* ---------- NAV ---------- */
+    header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 100;
+      background: var(--header-bg);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border-bottom: 1px solid rgba(197, 198, 205, 0.4);
+      transition: background-color .4s ease, box-shadow .4s ease, border-color .4s ease;
+    }
+
+    header.scrolled {
+      background: var(--header-bg);
+      backdrop-filter: blur(28px) saturate(1.4);
+      -webkit-backdrop-filter: blur(28px) saturate(1.4);
+      border-bottom-color: rgba(197, 198, 205, 0.2);
+      box-shadow: 0 12px 32px rgba(9, 20, 38, 0.10);
+    }
+
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 18px 32px;
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    .logo {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 6px;
+      position: relative;
+    }
+
+    .nav-links a {
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-surface-variant);
+      position: relative;
+      z-index: 1;
+      padding: 9px 14px;
+      border-radius: 9999px;
+      white-space: nowrap;
+      transition: color .3s ease;
+    }
+
+    .nav-links a.active,
+    .nav-links a:hover {
+      color: #fff;
+    }
+
+    .nav-pill {
+      position: absolute;
+      top: 50%;
+      left: 0;
+      height: 36px;
+      transform: translateY(-50%);
+      border-radius: 9999px;
+      background: var(--primary-container);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    .nav-pill.ready {
+      transition: left .5s cubic-bezier(.65, 0, .35, 1), width .5s cubic-bezier(.65, 0, .35, 1);
+    }
+
+    .nav-pill.ready.move {
+      animation: liquidWobble .55s cubic-bezier(.65, 0, .35, 1);
+    }
+
+    @keyframes liquidWobble {
+      0% {
+        transform: translateY(-50%) scaleX(1);
+      }
+
+      40% {
+        transform: translateY(-50%) scaleX(1.14);
+      }
+
+      62% {
+        transform: translateY(-50%) scaleX(0.9);
+      }
+
+      100% {
+        transform: translateY(-50%) scaleX(1);
+      }
+    }
+
+    .nav-links a:active {
+      opacity: 0.55;
+    }
+
+    .nav-links a::after {
+      content: "";
+      position: absolute;
+      left: 14px;
+      right: 14px;
+      bottom: 5px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--accent);
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform .32s ease;
+    }
+
+    .nav-links a:hover::after,
+    .nav-links a.active::after {
+      transform: scaleX(1);
+    }
+
+    .nav-right {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .btn-resume {
+      background: var(--primary);
+      color: #fff;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 0.5rem;
+      transition: transform .2s ease;
+    }
+
+    .btn-resume:hover {
+      transform: translateY(-2px);
+    }
+
+    .theme-toggle {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-lowest);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      cursor: pointer;
+      flex-shrink: 0;
+      transition: transform .2s ease, background-color .35s ease, border-color .35s ease;
+    }
+
+    .theme-toggle:hover {
+      transform: translateY(-2px);
+    }
+
+    .theme-toggle:active {
+      transform: translateY(1px) scale(0.93);
+    }
+
+    .theme-toggle svg {
+      width: 18px;
+      height: 18px;
+    }
+
+    .theme-toggle .icon-sun,
+    .theme-toggle .icon-moon {
+      transition: transform .5s cubic-bezier(.34, 1.56, .64, 1), opacity .3s ease;
+    }
+
+    .theme-toggle:hover .icon-sun,
+    .theme-toggle:hover .icon-moon {
+      transform: rotate(60deg) scale(1.15);
+    }
+
+    .theme-toggle svg.theme-spin,
+    .mobile-theme-toggle svg.theme-spin {
+      animation: themeSpin .6s cubic-bezier(.34, 1.56, .64, 1);
+    }
+
+    @keyframes themeSpin {
+      from {
+        transform: rotate(0deg) scale(1);
+      }
+
+      to {
+        transform: rotate(360deg) scale(1);
+      }
+    }
+
+    .theme-toggle .icon-moon {
+      display: none;
+    }
+
+    [data-theme="dark"] .theme-toggle .icon-sun {
+      display: none;
+    }
+
+    [data-theme="dark"] .theme-toggle .icon-moon {
+      display: block;
+    }
+
+    .mobile-theme-toggle {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--on-surface-variant);
+      background: var(--surface-container-low);
+      border: 1px solid var(--outline-variant);
+      border-radius: 0.6rem;
+      padding: 12px 16px;
+      cursor: pointer;
+      margin-top: 4px;
+    }
+
+    .mobile-theme-toggle svg {
+      width: 18px;
+      height: 18px;
+      color: var(--accent);
+      flex-shrink: 0;
+    }
+
+    .mobile-theme-toggle .icon-moon {
+      display: none;
+    }
+
+    [data-theme="dark"] .mobile-theme-toggle .icon-sun {
+      display: none;
+    }
+
+    [data-theme="dark"] .mobile-theme-toggle .icon-moon {
+      display: flex;
+    }
+
+    .burger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+    }
+
+    .burger span {
+      width: 22px;
+      height: 2px;
+      background: var(--accent);
+      display: block;
+    }
+
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 99;
+      background: rgba(9, 20, 38, 0.55);
+      backdrop-filter: blur(8px);
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity .3s ease;
+    }
+
+    .mobile-menu.open {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .mobile-panel {
+      position: absolute;
+      top: 0;
+      right: 0;
+      height: 100%;
+      width: 78%;
+      max-width: 320px;
+      background: var(--surface-container-lowest);
+      padding: 100px 32px 32px;
+      transform: translateX(100%);
+      transition: transform .3s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 26px;
+    }
+
+    .mobile-menu.open .mobile-panel {
+      transform: translateX(0);
+    }
+
+    .mobile-panel a {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 20px;
+      color: var(--accent);
+    }
+
+    @media (max-width:860px) {
+      .nav-links {
+        display: none;
+      }
+
+      .btn-resume {
+        display: none;
+      }
+
+      .burger {
+        display: flex;
+      }
+
+      .mobile-menu {
+        display: block;
+      }
+    }
+
+    /* ---------- HERO ---------- */
+    .hero {
+      padding: 180px 0 100px;
+      position: relative;
+      background:
+        radial-gradient(700px 400px at 85% 0%, rgba(9, 20, 38, 0.06), transparent 60%),
+        radial-gradient(600px 400px at 0% 100%, rgba(224, 224, 219, 0.7), transparent 60%);
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr;
+      gap: 64px;
+      align-items: center;
+      position: relative;
+      z-index: 1;
+    }
+
+    .hero-particles {
+      position: absolute;
+      inset: 0;
+      overflow: hidden;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .hero-particles span {
+      position: absolute;
+      bottom: -60px;
+      border-radius: 50%;
+      background: var(--primary);
+      opacity: 0;
+      animation: particleRise linear infinite;
+    }
+
+    .hero-particles span:nth-child(1) {
+      left: 8%;
+      width: 8px;
+      height: 8px;
+      animation-duration: 13s;
+      animation-delay: 0s;
+    }
+
+    .hero-particles span:nth-child(2) {
+      left: 18%;
+      width: 5px;
+      height: 5px;
+      animation-duration: 17s;
+      animation-delay: 2s;
+    }
+
+    .hero-particles span:nth-child(3) {
+      left: 30%;
+      width: 11px;
+      height: 11px;
+      animation-duration: 15s;
+      animation-delay: 4s;
+    }
+
+    .hero-particles span:nth-child(4) {
+      left: 42%;
+      width: 6px;
+      height: 6px;
+      animation-duration: 19s;
+      animation-delay: 1s;
+    }
+
+    .hero-particles span:nth-child(5) {
+      left: 55%;
+      width: 9px;
+      height: 9px;
+      animation-duration: 14s;
+      animation-delay: 5s;
+    }
+
+    .hero-particles span:nth-child(6) {
+      left: 66%;
+      width: 5px;
+      height: 5px;
+      animation-duration: 18s;
+      animation-delay: 3s;
+    }
+
+    .hero-particles span:nth-child(7) {
+      left: 76%;
+      width: 12px;
+      height: 12px;
+      animation-duration: 16s;
+      animation-delay: 0.5s;
+    }
+
+    .hero-particles span:nth-child(8) {
+      left: 88%;
+      width: 7px;
+      height: 7px;
+      animation-duration: 20s;
+      animation-delay: 6s;
+    }
+
+    @keyframes particleRise {
+      0% {
+        transform: translateY(0) translateX(0);
+        opacity: 0;
+      }
+
+      10% {
+        opacity: 0.5;
+      }
+
+      60% {
+        transform: translateY(-52vh) translateX(14px);
+        opacity: 0.35;
+      }
+
+      100% {
+        transform: translateY(-104vh) translateX(-8px);
+        opacity: 0;
+      }
+    }
+
+    @media (max-width:860px) {
+      .hero-grid {
+        grid-template-columns: 1fr;
+        gap: 40px;
+      }
+    }
+
+    .hero-portrait {
+      aspect-ratio: 4/5;
+      border-radius: 1.5rem;
+      overflow: hidden;
+      background: linear-gradient(160deg, var(--primary) 0%, var(--primary-container) 55%, #3c475a 100%);
+      display: flex;
+      align-items: end;
+      justify-content: center;
+      box-shadow: 0 30px 60px rgba(9, 20, 38, 0.18);
+      position: relative;
+    }
+
+    .hero-portrait-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.12);
+      will-change: transform;
+    }
+
+    .hero-portrait::before {
+      content: "RF";
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 120px;
+      color: rgba(255, 255, 255, 0.08);
+    }
+
+    .hero-portrait span {
+      position: relative;
+      color: #fff;
+      font-family: 'Inter', sans-serif;
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      padding: 22px;
+      opacity: 0.85;
+    }
+
+    /* ---------- 3D CARD SIDEBAR ---------- */
+    .card3d {
+      position: relative;
+      perspective: 1000px;
+    }
+
+    .card3d-inner {
+      position: relative;
+      transform-style: preserve-3d;
+      transition: transform .2s ease-out;
+      will-change: transform;
+    }
+
+    .card3d-sidebar {
+      position: absolute;
+      top: 50%;
+      left: -16px;
+      transform: translateY(-50%) translateZ(50px);
+      background: var(--primary);
+      color: #fff;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      writing-mode: vertical-rl;
+      text-orientation: mixed;
+      padding: 18px 10px;
+      border-radius: 9999px;
+      box-shadow: 0 16px 32px rgba(9, 20, 38, 0.35);
+      z-index: 3;
+      pointer-events: none;
+    }
+
+    @media (max-width: 860px) {
+      .card3d-sidebar {
+        left: -8px;
+      }
+    }
+
+    /* ---------- FLOATING HERO CARDS ---------- */
+    .float-card {
+      position: absolute;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 10px 14px;
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 14px;
+      box-shadow: 0 18px 40px rgba(9, 20, 38, 0.16);
+      z-index: 4;
+      font-size: 12px;
+      animation: floatCard 5.5s ease-in-out infinite;
+    }
+
+    .float-card svg {
+      width: 30px;
+      height: 30px;
+      padding: 6px;
+      box-sizing: border-box;
+      border-radius: 9px;
+      background: var(--primary);
+      color: #fff;
+      flex-shrink: 0;
+    }
+
+    .float-card b {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      color: var(--accent);
+      display: block;
+      line-height: 1.25;
+    }
+
+    .float-card small {
+      color: var(--on-surface-variant);
+      font-size: 11px;
+      display: block;
+      margin-top: 1px;
+    }
+
+    .fc-a {
+      top: 8%;
+      right: -5%;
+      animation-delay: .4s;
+    }
+
+    .fc-b {
+      bottom: 6%;
+      left: -6%;
+      animation-delay: 1.8s;
+    }
+
+    @keyframes floatCard {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-12px);
+      }
+    }
+
+    @media (max-width: 900px) {
+      .float-card {
+        display: none;
+      }
+    }
+
+    .hero-name {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: clamp(34px, 5.5vw, 56px);
+      line-height: 1.08;
+      letter-spacing: -0.02em;
+      color: var(--accent);
+      margin-bottom: 16px;
+    }
+
+    .hero-roles {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 22px;
+    }
+
+    .role-chip {
+      font-size: 12.5px;
+      font-weight: 600;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      background: var(--secondary-container);
+      color: var(--on-secondary-container);
+      padding: 8px 16px;
+      border-radius: 9999px;
+    }
+
+    .hero-desc {
+      color: var(--on-surface-variant);
+      font-size: 16.5px;
+      max-width: 520px;
+      margin-bottom: 32px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .hero-social {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+
+    .hero-social a {
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      color: var(--accent);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      box-shadow: 0 8px 18px rgba(9, 20, 38, 0.08);
+      transition: transform .2s ease, box-shadow .2s ease, background .2s ease;
+    }
+
+    .hero-social a:hover {
+      transform: translateY(-3px);
+      background: var(--primary);
+      color: #fff;
+      box-shadow: 0 14px 26px rgba(9, 20, 38, 0.2);
+    }
+
+    .hero-social a:active {
+      transform: translateY(1px) scale(0.93);
+      box-shadow: inset 0 3px 7px rgba(0, 0, 0, 0.3);
+    }
+
+    .btn-primary {
+      background: var(--primary);
+      color: #fff;
+      font-weight: 600;
+      font-size: 14.5px;
+      padding: 14px 28px;
+      border-radius: 0.5rem;
+      transition: transform .2s ease, box-shadow .2s ease;
+      box-shadow: 0 14px 30px rgba(9, 20, 38, 0.18);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .btn-primary::after {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 50%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.35), transparent);
+      transform: skewX(-20deg);
+      transition: left .55s ease;
+      pointer-events: none;
+    }
+
+    .btn-primary:hover::after {
+      left: 130%;
+    }
+
+    .btn-primary:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-primary:active {
+      transform: translateY(1px);
+      box-shadow: 0 4px 10px rgba(9, 20, 38, 0.25), inset 0 2px 4px rgba(0, 0, 0, 0.25);
+    }
+
+    .btn-ghost {
+      background: rgba(255, 255, 255, 0.6);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--outline-variant);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 14.5px;
+      padding: 14px 28px;
+      border-radius: 0.5rem;
+      transition: transform .2s ease, box-shadow .2s ease;
+    }
+
+    .btn-ghost:hover {
+      transform: translateY(-3px);
+    }
+
+    .btn-ghost:active {
+      transform: translateY(1px);
+      box-shadow: inset 0 2px 5px rgba(9, 20, 38, 0.18);
+    }
+
+    /* ---------- ABOUT ---------- */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 0.8fr 1.2fr;
+      gap: 56px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 18px;
+      margin-top: 48px;
+    }
+
+    .stat-item {
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      padding: 24px 16px;
+      text-align: center;
+      box-shadow: 0 14px 30px rgba(9, 20, 38, 0.05);
+      transition: transform .3s ease, box-shadow .3s ease;
+    }
+
+    .stat-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 22px 44px rgba(9, 20, 38, 0.12);
+    }
+
+    .stat-num {
+      display: block;
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 44px;
+      line-height: 1;
+      color: var(--primary);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .stat-label {
+      display: block;
+      margin-top: 10px;
+      font-size: 13px;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      letter-spacing: 0.02em;
+    }
+
+    @media (max-width:860px) {
+      .stats-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width:480px) {
+      .stats-grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 12px;
+      }
+
+      .stat-num {
+        font-size: 34px;
+      }
+    }
+
+    @media (max-width:860px) {
+      .about-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .about-photo {
+      border-radius: 1.5rem;
+      aspect-ratio: 3/4;
+      background: var(--secondary-container);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      color: var(--on-secondary-container);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      position: relative;
+    }
+
+    .about-photo-img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transform: scale(1.12);
+      will-change: transform;
+    }
+
+    .info-card {
+      margin-top: 24px;
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      padding: 22px 24px;
+      box-shadow: 0 20px 40px rgba(9, 20, 38, 0.04);
+    }
+
+    .info-row {
+      display: flex;
+      justify-content: space-between;
+      font-size: 14px;
+      padding: 9px 0;
+      border-bottom: 1px dashed var(--outline-variant);
+    }
+
+    .info-row:last-child {
+      border-bottom: none;
+    }
+
+    .info-row b {
+      color: var(--on-surface-variant);
+      font-weight: 600;
+    }
+
+    .timeline {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+      margin-top: 8px;
+    }
+
+    .timeline-item {
+      display: flex;
+      gap: 18px;
+    }
+
+    .timeline-dot {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: var(--accent);
+      margin-top: 6px;
+      flex-shrink: 0;
+    }
+
+    .timeline-item h4 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--accent);
+      margin-bottom: 4px;
+    }
+
+    .timeline-item p {
+      font-size: 14px;
+      color: var(--on-surface-variant);
+    }
+
+    /* ---------- SKILLS ---------- */
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 28px;
+    }
+
+    @media (max-width:960px) {
+      .skills-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .skill-card {
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      padding: 28px;
+      box-shadow: 0 20px 40px rgba(9, 20, 38, 0.04);
+    }
+
+    .skill-card h3 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--accent);
+      margin-bottom: 20px;
+    }
+
+    .tool-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 14px;
+    }
+
+    .tool-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 10px;
+      padding: 16px 8px;
+      border: 1px solid var(--outline-variant);
+      border-radius: 0.75rem;
+      background: var(--surface-container-low);
+      perspective: 420px;
+      transition: transform .3s ease, box-shadow .3s ease, border-color .3s ease, background-color .35s ease;
+    }
+
+    .tool-item:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 14px 28px rgba(9, 20, 38, 0.1);
+      border-color: var(--primary);
+    }
+
+    .tool-logo {
+      width: 40px;
+      height: 40px;
+      padding: 7px;
+      box-sizing: border-box;
+      background: #ffffff;
+      border-radius: 9px;
+      box-shadow: 0 2px 6px rgba(9, 20, 38, 0.08);
+      color: var(--accent);
+      transition: transform .3s ease;
+      animation: toolFloat 3.8s ease-in-out infinite;
+    }
+
+    .tool-item:nth-child(even) .tool-logo {
+      animation-delay: .7s;
+    }
+
+    .tool-item:nth-child(3n) .tool-logo {
+      animation-delay: 1.4s;
+    }
+
+    @keyframes toolFloat {
+
+      0%,
+      100% {
+        transform: translateY(0);
+      }
+
+      50% {
+        transform: translateY(-3px);
+      }
+    }
+
+    .tool-item:hover .tool-logo {
+      transform: rotateX(12deg) rotateY(-12deg) scale(1.12);
+      animation: none;
+    }
+
+    .tool-name {
+      font-size: 12px;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      text-align: center;
+      line-height: 1.3;
+    }
+
+    /* ---------- TABS (shared: portfolio + certificate) ---------- */
+    .tabs {
+      display: flex;
+      gap: 8px;
+      flex-wrap: wrap;
+      border-bottom: 1px solid var(--outline-variant);
+      margin-bottom: 36px;
+    }
+
+    .tab {
+      font-family: 'Inter', sans-serif;
+      font-weight: 600;
+      font-size: 14px;
+      color: var(--on-surface-variant);
+      background: transparent;
+      border: none;
+      padding: 12px 18px;
+      cursor: pointer;
+      position: relative;
+      border-radius: 0.4rem;
+      transition: transform .15s ease, box-shadow .15s ease;
+    }
+
+    .tab:active {
+      transform: translateY(1px) scale(0.97);
+      box-shadow: inset 0 2px 5px rgba(9, 20, 38, 0.15);
+    }
+
+    .tab .count {
+      font-size: 11px;
+      background: var(--surface-container);
+      padding: 2px 7px;
+      border-radius: 20px;
+      margin-left: 6px;
+    }
+
+    .tab.active {
+      color: var(--accent);
+    }
+
+    .tab.active .count {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    .tab.active::after {
+      content: "";
+      position: absolute;
+      left: 8%;
+      right: 8%;
+      bottom: -1px;
+      height: 2px;
+      background: var(--accent);
+      border-radius: 2px;
+    }
+
+    a.tab-link {
+      text-decoration: none;
+      display: inline-block;
+    }
+
+    a.tab-link:hover {
+      color: var(--accent);
+    }
+
+    .panel {
+      display: none;
+    }
+
+    .panel.active {
+      display: block;
+      animation: fadeIn .35s ease;
+    }
+
+    @keyframes fadeIn {
+      from {
+        opacity: 0;
+        transform: translateY(6px);
+      }
+
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    /* ---------- PORTFOLIO CARDS ---------- */
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      perspective: 1200px;
+    }
+
+    @media (max-width:960px) {
+      .grid-3 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width:640px) {
+      .grid-3 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .grid-4 {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 22px;
+      perspective: 1200px;
+    }
+
+    @media (max-width:960px) {
+      .grid-4 {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width:480px) {
+      .grid-4 {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .proj-card {
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(9, 20, 38, 0.04);
+      transition: transform .3s ease, box-shadow .3s ease;
+      position: relative;
+      will-change: transform;
+    }
+
+    .proj-glow {
+      position: absolute;
+      inset: 0;
+      border-radius: 1rem;
+      z-index: 1;
+      pointer-events: none;
+      opacity: 0;
+      transition: opacity .3s ease;
+      background: radial-gradient(300px circle at var(--mx, 50%) var(--my, 50%), rgba(79, 70, 229, 0.18), transparent 65%);
+    }
+
+    .proj-card:hover .proj-glow {
+      opacity: 1;
+    }
+
+    .proj-card::before,
+    .cert-card::before,
+    .skill-card::before,
+    .gear-card::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: -80%;
+      width: 45%;
+      height: 100%;
+      background: linear-gradient(100deg, transparent, rgba(255, 255, 255, 0.22), transparent);
+      transform: skewX(-20deg);
+      transition: left .6s ease;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .proj-card:hover::before,
+    .cert-card:hover::before,
+    .skill-card:hover::before,
+    .gear-card:hover::before {
+      left: 130%;
+    }
+
+    .proj-card:hover {
+      transform: translateY(-4px) scale(1.01);
+      box-shadow: 0 26px 52px rgba(9, 20, 38, 0.1);
+    }
+
+    .proj-thumb {
+      aspect-ratio: 16/10;
+      background: linear-gradient(135deg, var(--primary-container), var(--primary));
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: rgba(255, 255, 255, 0.55);
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .proj-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      transition: transform .4s ease;
+    }
+
+    .proj-card:hover .proj-thumb img {
+      transform: scale(1.05);
+    }
+
+    .proj-body {
+      padding: 20px;
+    }
+
+    .proj-cat {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--on-primary-container);
+      margin-bottom: 8px;
+    }
+
+    .proj-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 16px;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .proj-desc {
+      font-size: 13.5px;
+      color: var(--on-surface-variant);
+      margin-bottom: 14px;
+    }
+
+    .proj-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+
+    .tag {
+      font-size: 11px;
+      font-weight: 600;
+      background: var(--surface-container);
+      color: var(--on-surface-variant);
+      padding: 5px 10px;
+      border-radius: 5px;
+    }
+
+    .photo-thumb {
+      background: var(--secondary-container);
+      object-fit: cover;
+      width: 100%;
+    }
+
+    .photo-portrait {
+      aspect-ratio: 9/16;
+    }
+
+    .photo-landscape {
+      aspect-ratio: 16/9;
+    }
+
+    .video-thumb {
+      aspect-ratio: 16/9;
+      background: linear-gradient(135deg, #1a2a3e, #091426);
+      position: relative;
+    }
+
+    .play {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .play span {
+      width: 52px;
+      height: 52px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.15);
+      backdrop-filter: blur(6px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #fff;
+      font-size: 18px;
+    }
+
+    /* ---------- CERTIFICATE ---------- */
+    .cert-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+      gap: 16px;
+      perspective: 1200px;
+    }
+
+    .cert-card {
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 0.75rem;
+      padding: 18px;
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+
+    .cert-card:hover {
+      transform: translateY(-3px);
+      box-shadow: 0 16px 32px rgba(9, 20, 38, 0.08);
+    }
+
+    .proj-card.is-link,
+    .cert-card.is-link {
+      cursor: pointer;
+      position: relative;
+    }
+
+    .proj-card.is-link::after,
+    .cert-card.is-link::after {
+      content: "Buka ↗";
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      z-index: 2;
+      font-size: 10.5px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      background: rgba(255, 255, 255, 0.92);
+      color: var(--primary);
+      padding: 4px 9px;
+      border-radius: 20px;
+      opacity: 0;
+      transform: translateY(-4px);
+      transition: opacity .2s ease, transform .2s ease;
+    }
+
+    .proj-card.is-link:hover::after,
+    .cert-card.is-link:hover::after {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .cert-top {
+      display: flex;
+      align-items: flex-start;
+      margin-bottom: 12px;
+    }
+
+    .cert-badge {
+      width: 32px;
+      height: 32px;
+      border-radius: 8px;
+      background: var(--tertiary-fixed);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      color: var(--accent);
+    }
+
+    .cert-date {
+      font-size: 11px;
+      color: var(--on-surface-variant);
+      background: var(--surface-container);
+      padding: 3px 9px;
+      border-radius: 20px;
+    }
+
+    .cert-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 14.5px;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .cert-meta {
+      font-size: 11.5px;
+      color: var(--on-surface-variant);
+    }
+
+    .cert-card.cert-card-h {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+
+    .cert-card.cert-card-h .cert-top {
+      margin-bottom: 0;
+    }
+
+    .cert-card.cert-card-h .cert-body {
+      min-width: 0;
+    }
+
+    /* ---------- ACHIEVEMENT ---------- */
+    .ach-card {
+      display: flex;
+      gap: 24px;
+      align-items: center;
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      padding: 26px;
+      box-shadow: 0 20px 40px rgba(9, 20, 38, 0.04);
+      transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s ease, border-color .35s ease;
+    }
+
+    .ach-card:hover {
+      transform: translateY(-4px);
+      border-color: var(--secondary-container);
+      box-shadow: 0 22px 48px rgba(9, 20, 38, 0.12), 0 0 0 1px var(--primary-container);
+    }
+
+    @media (max-width:640px) {
+      .ach-card {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    .ach-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      background: var(--secondary-container);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 26px;
+      flex-shrink: 0;
+    }
+
+    .ach-card h4 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .ach-card p {
+      font-size: 14px;
+      color: var(--on-surface-variant);
+    }
+
+    .ach-badge {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-primary-container);
+      margin-bottom: 4px;
+      display: block;
+    }
+
+    /* ---------- GEAR ---------- */
+    .gear-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 20px;
+    }
+
+    @media (max-width:860px) {
+      .gear-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width:480px) {
+      .gear-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .gear-card {
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(9, 20, 38, 0.04);
+    }
+
+    .gear-thumb {
+      aspect-ratio: 1/1;
+      background: var(--surface-container);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 34px;
+      padding: 24px;
+      overflow: hidden;
+    }
+
+    .gear-thumb img {
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+      transition: transform .4s ease;
+    }
+
+    .gear-card:hover .gear-thumb img {
+      transform: scale(1.08);
+    }
+
+    .gear-body {
+      padding: 16px;
+    }
+
+    .gear-body h5 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--accent);
+      margin-bottom: 6px;
+    }
+
+    .gear-body p {
+      font-size: 12px;
+      color: var(--on-surface-variant);
+    }
+
+    /* ---------- BLOG ---------- */
+    .blog-card {
+      background: var(--surface-container-lowest);
+      border: 1px solid var(--outline-variant);
+      border-radius: 1rem;
+      overflow: hidden;
+      box-shadow: 0 20px 40px rgba(9, 20, 38, 0.04);
+      transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s ease, border-color .35s ease;
+    }
+
+    .blog-card:hover {
+      transform: translateY(-6px);
+      border-color: var(--primary);
+      box-shadow: 0 26px 56px rgba(9, 20, 38, 0.14), 0 0 0 1px var(--primary), 0 10px 30px rgba(79, 70, 229, 0.12);
+    }
+
+    .blog-thumb {
+      aspect-ratio: 16/9;
+      background: var(--surface-container);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .blog-thumb::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(115deg, transparent 30%, rgba(255, 255, 255, 0.22) 48%, transparent 62%);
+      transform: translateX(-110%);
+      animation: blogShimmer 4.2s ease-in-out infinite;
+      pointer-events: none;
+    }
+
+    @keyframes blogShimmer {
+
+      0%,
+      55% {
+        transform: translateX(-110%);
+      }
+
+      100% {
+        transform: translateX(110%);
+      }
+    }
+
+    .blog-more {
+      display: inline-block;
+      transition: transform .3s ease;
+    }
+
+    .blog-card:hover .blog-more {
+      transform: translateX(5px);
+    }
+
+    .blog-body {
+      padding: 20px;
+    }
+
+    .blog-cat {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      color: var(--on-primary-container);
+      margin-bottom: 8px;
+    }
+
+    .blog-title {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 15.5px;
+      color: var(--accent);
+      margin-bottom: 8px;
+    }
+
+    .blog-desc {
+      font-size: 13px;
+      color: var(--on-surface-variant);
+    }
+
+    /* ---------- CONTACT ---------- */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1.2fr 0.8fr;
+      gap: 48px;
+    }
+
+    @media (max-width:860px) {
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .field {
+      margin-bottom: 18px;
+    }
+
+    .field label {
+      display: block;
+      font-size: 12.5px;
+      font-weight: 600;
+      color: var(--on-surface-variant);
+      margin-bottom: 6px;
+    }
+
+    .field input,
+    .field textarea {
+      width: 100%;
+      border: 1px solid var(--outline-variant);
+      background: var(--surface-container-low);
+      border-radius: 0.5rem;
+      padding: 12px 14px;
+      font-family: 'Inter', sans-serif;
+      font-size: 14px;
+      color: var(--on-surface);
+    }
+
+    .field input:focus,
+    .field textarea:focus {
+      outline: none;
+      border-color: var(--accent);
+      background: var(--surface-container-lowest);
+    }
+
+    .contact-info-card {
+      background: var(--primary);
+      color: #fff;
+      border-radius: 1rem;
+      padding: 32px;
+    }
+
+    .contact-info-card h4 {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: 17px;
+      margin-bottom: 20px;
+    }
+
+    .contact-row {
+      display: flex;
+      gap: 12px;
+      align-items: center;
+      font-size: 14px;
+      padding: 10px 0;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      color: rgba(255, 255, 255, 0.85);
+    }
+
+    .contact-row:last-child {
+      border-bottom: none;
+    }
+
+    .contact-row b {
+      color: #fff;
+      font-weight: 600;
+      min-width: 78px;
+      display: inline-block;
+    }
+
+    .contact-row a {
+      color: rgba(255, 255, 255, 0.85);
+      transition: color .2s ease;
+    }
+
+    .contact-row a:hover {
+      color: #fff;
+      text-decoration: underline;
+    }
+
+    /* ---------- FOOTER ---------- */
+    footer {
+      background: var(--primary);
+      color: rgba(255, 255, 255, 0.7);
+      padding: 56px 0 28px;
+      margin-top: 40px;
+    }
+
+    .footer-top {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 32px;
+      margin-bottom: 36px;
+    }
+
+    .footer-logo {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 800;
+      font-size: 20px;
+      color: #fff;
+      margin-bottom: 10px;
+    }
+
+    .footer-links {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+    }
+
+    .footer-links a {
+      font-size: 13px;
+      font-weight: 600;
+    }
+
+    .footer-social {
+      display: flex;
+      gap: 14px;
+    }
+
+    .footer-social a {
+      width: 36px;
+      height: 36px;
+      border-radius: 50%;
+      background: rgba(255, 255, 255, 0.08);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      transition: background .2s ease, transform .2s ease;
+    }
+
+    .footer-social a:hover {
+      background: rgba(255, 255, 255, 0.18);
+      transform: translateY(-2px);
+    }
+
+    .footer-social a:active {
+      transform: translateY(1px) scale(0.94);
+      box-shadow: inset 0 2px 6px rgba(0, 0, 0, 0.35);
+    }
+
+    .footer-bottom {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 12px;
+      font-size: 12.5px;
+      padding-top: 24px;
+      border-top: 1px solid rgba(255, 255, 255, 0.12);
+    }
+
+    .back-top {
+      font-weight: 600;
+    }
+
+    /* ---------- GLOBAL CLICK RIPPLE ---------- */
+    .click-ripple {
+      position: fixed;
+      left: 0;
+      top: 0;
+      width: 24px;
+      height: 24px;
+      margin-left: -12px;
+      margin-top: -12px;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      background: rgba(9, 20, 38, 0.16);
+      box-shadow: 0 0 0 0 rgba(9, 20, 38, 0.22);
+      transform: scale(0);
+      animation: clickRippleExpand .6s ease-out forwards;
+    }
+
+    @keyframes clickRippleExpand {
+      0% {
+        transform: scale(0);
+        opacity: 0.55;
+        box-shadow: 0 0 0 0 rgba(9, 20, 38, 0.25);
+      }
+
+      60% {
+        opacity: 0.35;
+      }
+
+      100% {
+        transform: scale(9);
+        opacity: 0;
+        box-shadow: 0 0 40px 22px rgba(9, 20, 38, 0);
+      }
+    }
+
+    /* ---------- CERT VIEWER MODAL ---------- */
+    .cert-viewer {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 9999;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cert-viewer.open {
+      display: flex;
+    }
+
+    .cert-viewer-backdrop {
+      position: absolute;
+      inset: 0;
+      background: rgba(0, 0, 0, 0.7);
+      backdrop-filter: blur(4px);
+    }
+
+    .cert-viewer-container {
+      position: relative;
+      width: 90vw;
+      max-width: 900px;
+      height: 85vh;
+      background: var(--surface-container, #1a1a2e);
+      border-radius: 16px;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+      box-shadow: 0 25px 60px rgba(0, 0, 0, 0.5);
+      z-index: 1;
+    }
+
+    .cert-viewer-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 14px 20px;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      flex-shrink: 0;
+    }
+
+    .cert-viewer-title {
+      font-weight: 700;
+      font-size: 14px;
+      color: var(--on-surface, #fff);
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      max-width: 80%;
+    }
+
+    .cert-viewer-close {
+      background: none;
+      border: none;
+      color: var(--on-surface-variant, #aaa);
+      font-size: 28px;
+      cursor: pointer;
+      line-height: 1;
+      padding: 0 4px;
+      transition: color 0.2s;
+    }
+
+    .cert-viewer-close:hover {
+      color: var(--accent, #b9c6db);
+    }
+
+    .cert-viewer-body {
+      flex: 1;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .cert-viewer-body iframe {
+      width: 100%;
+      height: 100%;
+      border: none;
+    }
+
+    .cert-viewer-watermark {
+      position: absolute;
+      inset: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      pointer-events: none;
+      z-index: 2;
+    }
+
+    .cert-viewer-watermark::before {
+      content: 'FOR PREVIEW ONLY';
+      font-family: 'Inter', system-ui, sans-serif;
+      font-size: clamp(24px, 5vw, 52px);
+      font-weight: 900;
+      color: rgba(255, 255, 255, 0.12);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transform: rotate(-25deg);
+      user-select: none;
+      white-space: nowrap;
+    }
+
+    .cert-viewer-footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 10px 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+      font-size: 11px;
+      color: var(--on-surface-variant, #888);
+      flex-shrink: 0;
+    }
+
+    .cert-viewer-dl {
+      color: var(--accent, #b9c6db);
+      text-decoration: none;
+      font-weight: 600;
+    }
+
+    .cert-viewer-dl:hover {
+      text-decoration: underline;
+    }
+
+    /* ---------- LIGHTBOX ---------- */
+    .lightbox {
+      position: fixed;
+      inset: 0;
+      z-index: 10000;
+      background: rgba(6, 12, 24, 0.92);
+      backdrop-filter: blur(10px);
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 24px;
+    }
+
+    .lightbox.open {
+      display: flex;
+    }
+
+    .lightbox-figure {
+      margin: 0;
+      max-width: min(92vw, 1100px);
+      max-height: 88vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .lightbox-figure img {
+      max-width: 100%;
+      max-height: 80vh;
+      border-radius: 0.75rem;
+      box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+      object-fit: contain;
+    }
+
+    .lightbox-figure figcaption {
+      color: rgba(255, 255, 255, 0.85);
+      font-size: 13.5px;
+      text-align: center;
+    }
+
+    .lightbox-close {
+      position: absolute;
+      top: 18px;
+      right: 22px;
+      background: none;
+      border: none;
+      color: #fff;
+      font-size: 34px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 6px 10px;
+      border-radius: 50%;
+      transition: background .2s ease;
+    }
+
+    .lightbox-close:hover {
+      background: rgba(255, 255, 255, 0.15);
+    }
+
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      background: rgba(255, 255, 255, 0.08);
+      border: none;
+      color: #fff;
+      font-size: 40px;
+      line-height: 1;
+      cursor: pointer;
+      padding: 10px 16px;
+      border-radius: 50%;
+      transition: background .2s ease;
+    }
+
+    .lightbox-nav:hover {
+      background: rgba(255, 255, 255, 0.2);
+    }
+
+    .lightbox-prev {
+      left: 18px;
+    }
+
+    .lightbox-next {
+      right: 18px;
+    }
+
+    .photo-thumb {
+      cursor: zoom-in;
+    }
+
+    /* ---------- SCROLL REVEAL ---------- */
+    .reveal {
+      opacity: 0;
+      transform: translateY(26px);
+      transition: opacity .7s cubic-bezier(.2, .7, .2, 1), transform .7s cubic-bezier(.2, .7, .2, 1);
+      will-change: opacity, transform;
+    }
+
+    .reveal.reveal-left {
+      transform: translateX(-26px);
+    }
+
+    .reveal.reveal-right {
+      transform: translateX(26px);
+    }
+
+    .reveal.reveal-zoom {
+      transform: scale(.92);
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: none;
+    }
+
+    /* stagger for grid children */
+    .stagger>.reveal:nth-child(2) {
+      transition-delay: .08s;
+    }
+
+    .stagger>.reveal:nth-child(3) {
+      transition-delay: .16s;
+    }
+
+    .stagger>.reveal:nth-child(4) {
+      transition-delay: .24s;
+    }
+
+    .stagger>.reveal:nth-child(5) {
+      transition-delay: .32s;
+    }
+
+    .stagger>.reveal:nth-child(6) {
+      transition-delay: .4s;
+    }
+
+    .stagger>.reveal:nth-child(7) {
+      transition-delay: .48s;
+    }
+
+    .stagger>.reveal:nth-child(8) {
+      transition-delay: .56s;
+    }
+
+    .stagger>.reveal:nth-child(n+9) {
+      transition-delay: .64s;
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+      }
+
+      .hero-particles,
+      .tool-logo,
+      .blog-thumb::after {
+        animation: none !important;
+      }
+    }
+
+    /* ---------- PRINT ---------- */
+    @media print {
+
+      header,
+      .mobile-menu,
+      .burger,
+      .theme-toggle,
+      .lightbox,
+      .back-top,
+      .hero-actions,
+      .hero-social,
+      #contact form {
+        display: none !important;
+      }
+
+      body {
+        background: #fff !important;
+        color: #111 !important;
+      }
+
+      section {
+        padding: 18px 0 !important;
+        background: #fff !important;
+        page-break-inside: avoid;
+      }
+
+      .card3d,
+      .card3d-inner,
+      .hero-portrait,
+      .about-photo,
+      .gear-thumb img,
+      .photo-thumb {
+        box-shadow: none !important;
+        transform: none !important;
+      }
+
+      .hero-particles {
+        display: none !important;
+      }
+
+      .blog-thumb::after {
+        display: none !important;
+      }
+
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      h2.section-title {
+        background: none !important;
+        -webkit-text-fill-color: var(--accent) !important;
+        color: var(--accent) !important;
+        animation: none !important;
+      }
+    }
+
+    /* ---------- TYPING EFFECT ---------- */
+    .hero-typed {
+      font-family: 'Manrope', sans-serif;
+      font-weight: 700;
+      font-size: clamp(17px, 2.3vw, 22px);
+      color: var(--on-surface);
+      margin-bottom: 20px;
+      min-height: 1.5em;
+      display: flex;
+      align-items: center;
+      gap: 2px;
+    }
+
+    .typed-text {
+      color: var(--primary);
+    }
+
+    .typed-caret {
+      width: 3px;
+      height: 1.15em;
+      background: var(--primary);
+      border-radius: 2px;
+      animation: caretBlink .85s steps(1) infinite;
+    }
+
+    @keyframes caretBlink {
+      50% {
+        opacity: 0;
+      }
+    }
+  </style>
+  <noscript>
+    <style>
+      .reveal {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+    </style>
+  </noscript>
+</head>
+
+<body>
+
+  <!-- PRELOADER -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-logo">RF</div>
+  </div>
+
+  <!-- SCROLL PROGRESS -->
+  <div class="scroll-progress" id="scrollProgress"></div>
+
+  <!-- NAV -->
+  <header>
+    <div class="nav">
+      <div class="logo">RF</div>
+      <nav class="nav-links">
+        <a href="#hero">Home</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#certificate">Certificate</a>
+        <a href="#achievement">Achievement</a>
+        <a href="#gear">Gear</a>
+        <a href="#blog">Blog</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-right">
+        <button class="theme-toggle" type="button" onclick="toggleTheme()" aria-label="Ganti mode gelap/terang"
+          title="Ganti mode gelap/terang">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="4"></circle>
+            <line x1="12" y1="2" x2="12" y2="4"></line>
+            <line x1="12" y1="20" x2="12" y2="22"></line>
+            <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+            <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+            <line x1="2" y1="12" x2="4" y2="12"></line>
+            <line x1="20" y1="12" x2="22" y2="12"></line>
+            <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+            <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+            stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <div class="burger" onclick="document.getElementById('mobileMenu').classList.add('open')">
+          <span></span><span></span><span></span>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" onclick="if(event.target===this) this.classList.remove('open')">
+    <div class="mobile-panel">
+      <a href="#hero" onclick="document.getElementById('mobileMenu').classList.remove('open')">Home</a>
+      <a href="#about" onclick="document.getElementById('mobileMenu').classList.remove('open')">About</a>
+      <a href="#skills" onclick="document.getElementById('mobileMenu').classList.remove('open')">Skills</a>
+      <a href="#portfolio" onclick="document.getElementById('mobileMenu').classList.remove('open')">Portfolio</a>
+      <a href="#certificate" onclick="document.getElementById('mobileMenu').classList.remove('open')">Certificate</a>
+      <a href="#achievement" onclick="document.getElementById('mobileMenu').classList.remove('open')">Achievement</a>
+      <a href="#gear" onclick="document.getElementById('mobileMenu').classList.remove('open')">Gear</a>
+      <a href="#blog" onclick="document.getElementById('mobileMenu').classList.remove('open')">Blog</a>
+      <a href="#contact" onclick="document.getElementById('mobileMenu').classList.remove('open')">Contact</a>
+      <button class="mobile-theme-toggle" type="button" onclick="toggleTheme()">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <line x1="12" y1="2" x2="12" y2="4"></line>
+          <line x1="12" y1="20" x2="12" y2="22"></line>
+          <line x1="4.93" y1="4.93" x2="6.34" y2="6.34"></line>
+          <line x1="17.66" y1="17.66" x2="19.07" y2="19.07"></line>
+          <line x1="2" y1="12" x2="4" y2="12"></line>
+          <line x1="20" y1="12" x2="22" y2="12"></line>
+          <line x1="4.93" y1="19.07" x2="6.34" y2="17.66"></line>
+          <line x1="17.66" y1="6.34" x2="19.07" y2="4.93"></line>
+        </svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+          stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+        </svg>
+        <span class="toggle-label">Mode Gelap</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-particles" aria-hidden="true">
+      <span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+    </div>
+    <div class="wrap hero-grid">
+      <div class="card3d reveal">
+        <div class="card3d-inner">
+          <div class="hero-portrait"><img src="profil.png" alt="Foto Raffy Dwi Febrian" class="hero-portrait-img"></div>
+          <div class="card3d-sidebar">Portrait</div>
+        </div>
+        <div class="float-card fc-a">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <path d="M3 3v18h18"></path>
+            <path d="M8 17v-6"></path>
+            <path d="M13 17V7"></path>
+            <path d="M18 17v-4"></path>
+          </svg>
+          <div><b>Data Analysis</b><small>55+ sertifikat</small></div>
+        </div>
+        <div class="float-card fc-b">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+            stroke-linejoin="round">
+            <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+            <path d="M10 9l6 3-6 3V9z"></path>
+          </svg>
+          <div><b>Visual Storytelling</b><small>Foto &amp; Video</small></div>
+        </div>
+      </div>
+      <div>
+        <div class="eyebrow reveal">Portfolio Personal</div>
+        <h1 class="hero-name reveal">Raffy Dwi Febrian</h1>
+        <div class="hero-roles reveal">
+          <span class="role-chip">Data</span>
+          <span class="role-chip">Photographer</span>
+          <span class="role-chip">Videographer</span>
+        </div>
+        <div class="hero-typed" aria-hidden="true">
+          <span class="typed-text" id="typedText"></span>
+          <span class="typed-caret"></span>
+        </div>
+        <p class="hero-desc reveal">Saya merupakan mahasiswa Sistem Informasi yang memiliki ketertarikan pada bidang
+          Data,
+          Fotografi, Videografi, dan Visual Storytelling. Saya senang mengubah data menjadi insight yang
+          bermanfaat sekaligus mengabadikan momen melalui karya visual yang berkualitas.</p>
+        <div class="hero-actions reveal">
+          <a href="#portfolio" class="btn-primary" data-magnetic>Lihat Portfolio</a>
+        </div>
+        <div class="hero-social reveal">
+          <a href="https://www.instagram.com/raffyfebriann_/" target="_blank" rel="noopener" title="Instagram"
+            aria-label="Instagram">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
+              <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
+            </svg>
+          </a>
+          <a href="https://www.linkedin.com/in/raffy-dwi-febrian-070673395/" target="_blank" rel="noopener"
+            title="LinkedIn" aria-label="LinkedIn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path>
+              <rect x="2" y="9" width="4" height="12"></rect>
+              <circle cx="4" cy="4" r="2"></circle>
+            </svg>
+          </a>
+          <a href="https://github.com/raffyfebrian" target="_blank" rel="noopener" title="GitHub"
+            aria-label="GitHub">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+              stroke-linecap="round" stroke-linejoin="round">
+              <path
+                d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22">
+              </path>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap">
+      <div class="eyebrow reveal">Tentang Saya</div>
+      <h2 class="section-title reveal">Perpaduan Logika Data<br />&amp; Kepekaan Visual</h2>
+      <p class="section-lede reveal">Mengenal lebih dekat latar belakang, perjalanan, dan cara saya bekerja di dua dunia
+        yang
+        berbeda namun saling melengkapi.</p>
+
+      <div class="about-grid">
+        <div>
+          <div class="card3d reveal">
+            <div class="card3d-inner">
+              <div class="about-photo reveal"><img src="about.png" alt="Foto profil Raffy Dwi Febrian"
+                  class="about-photo-img" loading="lazy"></div>
+              <div class="card3d-sidebar">Profil</div>
+            </div>
+          </div>
+          <div class="info-card">
+            <div class="info-row"><span>Nama</span><b>Raffy Dwi Febrian</b></div>
+            <div class="info-row"><span>Status</span><b>Mahasiswa</b></div>
+            <div class="info-row"><span>Jurusan</span><b>Sistem Informasi</b></div>
+            <div class="info-row"><span>Lokasi</span><b>Kepulauan Bangka Belitung</b></div>
+            <div class="info-row"><span>Fokus</span><b>Data &amp; Visual Storytelling</b></div>
+          </div>
+        </div>
+        <div>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <h4>Pendidikan — SMA Negeri 1 Tanjungpandan</h4>
+                <p>Mengasah minat awal pada videografi lewat kompetisi video profil sekolah, sekaligus dasar berpikir
+                  analitis.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <h4>Pendidikan — Mahasiswa Sistem Informasi</h4>
+                <p>Memperdalam data analysis, database, dan pengembangan sistem sembari terus mengasah keterampilan
+                  fotografi &amp; editing.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <h4>Pelatihan &amp; Sertifikasi Terstruktur</h4>
+                <p>55 sertifikat dari DQLab, MySkill, Microsoft, dan Huawei ICT Academy meliputi data science, Excel,
+                  Power BI, dan jaringan komputer.</p>
+              </div>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-dot"></div>
+              <div>
+                <h4>Praktik &amp; Karya</h4>
+                <p>Mengerjakan proyek dashboard data serta sesi foto dan video, termasuk meraih Juara 2 Kameraman
+                  tingkat provinsi.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="stats-grid stagger">
+        <div class="stat-item reveal">
+          <span class="stat-num" data-count="55">0</span>
+          <span class="stat-label">Sertifikat</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-count="17">0</span>
+          <span class="stat-label">Proyek &amp; Karya</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-count="9">0</span>
+          <span class="stat-label">Foto Terpilih</span>
+        </div>
+        <div class="stat-item reveal">
+          <span class="stat-num" data-count="6">0</span>
+          <span class="stat-label">Perangkat Kreatif</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills" style="background:var(--surface-container-low);">
+    <div class="wrap">
+      <div class="eyebrow reveal">Kemampuan</div>
+      <h2 class="section-title reveal">Skills</h2>
+      <p class="section-lede reveal">Kombinasi kemampuan teknis analisis data dengan keterampilan visual di bidang
+        fotografi
+        dan videografi.</p>
+
+      <div class="skills-grid">
+        <div class="skill-card reveal">
+          <h3>Data</h3>
+          <div class="tool-grid">
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#3776AB">
+                <path
+                  d="M14.25.18l.9.2.73.26.59.3.45.32.34.34.25.34.16.33.1.3.04.26.02.2-.01.13V8.5l-.05.63-.13.55-.21.46-.26.38-.3.31-.33.25-.35.19-.35.14-.33.1-.3.07-.26.04-.21.02H8.77l-.69.05-.59.14-.5.22-.41.27-.33.32-.27.35-.2.36-.15.37-.1.35-.07.32-.04.27-.02.21v3.06H3.17l-.21-.03-.28-.07-.32-.12-.35-.18-.36-.26-.36-.36-.35-.46-.32-.59-.28-.73-.21-.88-.14-1.05-.05-1.23.06-1.22.16-1.04.24-.87.32-.71.36-.57.4-.44.42-.33.42-.24.4-.16.36-.1.32-.05.24-.01h.16l.06.01h8.16v-.83H6.18l-.01-2.75-.02-.37.05-.34.11-.31.17-.28.25-.26.31-.23.38-.2.44-.18.51-.15.58-.12.64-.1.71-.06.77-.04.84-.02 1.27.05zm-6.3 1.98l-.23.33-.08.41.08.41.23.34.33.22.41.09.41-.09.33-.22.23-.34.08-.41-.08-.41-.23-.33-.33-.22-.41-.09-.41.09zm13.09 3.95l.28.06.32.12.35.18.36.27.36.35.35.47.32.59.28.73.21.88.14 1.04.05 1.23-.06 1.23-.16 1.04-.24.86-.32.71-.36.57-.4.45-.42.33-.42.24-.4.16-.36.09-.32.05-.24.02-.16-.01h-8.22v.82h5.84l.01 2.76.02.36-.05.34-.11.31-.17.29-.25.25-.31.24-.38.2-.44.17-.51.15-.58.13-.64.09-.71.07-.77.04-.84.01-1.27-.04-1.07-.14-.9-.2-.73-.25-.59-.3-.45-.33-.34-.34-.25-.34-.16-.33-.1-.3-.04-.25-.02-.2.01-.13v-5.34l.05-.64.13-.54.21-.46.26-.38.3-.32.33-.24.35-.2.35-.14.33-.1.3-.06.26-.04.21-.02.13-.01h5.84l.69-.05.59-.14.5-.21.41-.28.33-.32.27-.35.2-.36.15-.36.1-.35.07-.32.04-.28.02-.21V6.07h2.09l.14.01zm-6.47 14.25l-.23.33-.08.41.08.41.23.33.33.23.41.08.41-.08.33-.23.23-.33.08-.41-.08-.41-.23-.33-.33-.23-.41-.08-.41.08z" />
+              </svg>
+              <span class="tool-name">Python</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#4479A1">
+                <path
+                  d="M16.405 5.501c-.115 0-.193.014-.274.033v.013h.014c.054.104.146.18.214.273.054.107.1.214.154.32l.014-.015c.094-.066.14-.172.14-.333-.04-.047-.046-.094-.08-.14-.04-.067-.126-.1-.18-.153zM5.77 18.695h-.927a50.854 50.854 0 00-.27-4.41h-.008l-1.41 4.41H2.45l-1.4-4.41h-.01a72.892 72.892 0 00-.195 4.41H0c.055-1.966.192-3.81.41-5.53h1.15l1.335 4.064h.008l1.347-4.064h1.095c.242 2.015.384 3.86.428 5.53zm4.017-4.08c-.378 2.045-.876 3.533-1.492 4.46-.482.716-1.01 1.073-1.583 1.073-.153 0-.34-.046-.566-.138v-.494c.11.017.24.026.386.026.268 0 .483-.075.647-.222.197-.18.295-.382.295-.605 0-.155-.077-.47-.23-.944L6.23 14.615h.91l.727 2.36c.164.536.233.91.205 1.123.4-1.064.678-2.227.835-3.483zm12.325 4.08h-2.63v-5.53h.885v4.85h1.745zm-3.32.135l-1.016-.5c.09-.076.177-.158.255-.25.433-.506.648-1.258.648-2.253 0-1.83-.718-2.746-2.155-2.746-.704 0-1.254.232-1.65.697-.43.508-.646 1.256-.646 2.245 0 .972.19 1.686.574 2.14.35.41.877.615 1.583.615.264 0 .506-.033.725-.098l1.325.772.36-.622zM15.5 17.588c-.225-.36-.337-.94-.337-1.736 0-1.393.424-2.09 1.27-2.09.443 0 .77.167.977.5.224.362.336.936.336 1.723 0 1.404-.424 2.108-1.27 2.108-.445 0-.77-.167-.978-.5zm-1.658-.425c0 .47-.172.856-.516 1.156-.344.3-.803.45-1.384.45-.543 0-1.064-.172-1.573-.515l.237-.476c.438.22.833.328 1.19.328.332 0 .593-.073.783-.22a.754.754 0 00.3-.615c0-.33-.23-.61-.648-.845-.388-.213-1.163-.657-1.163-.657-.422-.307-.632-.636-.632-1.177 0-.45.157-.81.47-1.085.315-.278.72-.415 1.22-.415.512 0 .98.136 1.4.41l-.213.476a2.726 2.726 0 00-1.064-.23c-.283 0-.502.068-.654.206a.685.685 0 00-.248.524c0 .328.234.61.666.85.393.215 1.187.67 1.187.67.433.305.648.63.648 1.168zm9.382-5.852c-.535-.014-.95.04-1.297.188-.1.04-.26.04-.274.167.055.053.063.14.11.214.08.134.218.313.346.407.14.11.28.216.427.31.26.16.555.255.81.416.145.094.293.213.44.313.073.05.12.14.214.172v-.02c-.046-.06-.06-.147-.105-.214-.067-.067-.134-.127-.2-.193a3.223 3.223 0 00-.695-.675c-.214-.146-.682-.35-.77-.595l-.013-.014c.146-.013.32-.066.46-.106.227-.06.435-.047.67-.106.106-.027.213-.06.32-.094v-.06c-.12-.12-.21-.283-.334-.395a8.867 8.867 0 00-1.104-.823c-.21-.134-.476-.22-.697-.334-.08-.04-.214-.06-.26-.127-.12-.146-.19-.34-.275-.514a17.69 17.69 0 01-.547-1.163c-.12-.262-.193-.523-.34-.763-.69-1.137-1.437-1.826-2.586-2.5-.247-.14-.543-.2-.856-.274-.167-.008-.334-.02-.5-.027-.11-.047-.216-.174-.31-.235-.38-.24-1.364-.76-1.644-.072-.18.434.267.862.422 1.082.115.153.26.328.34.5.047.116.06.235.107.356.106.294.207.622.347.897.073.14.153.287.247.413.054.073.146.107.167.227-.094.136-.1.334-.154.5-.24.757-.146 1.693.194 2.25.107.166.362.534.703.393.3-.12.234-.5.32-.835.02-.08.007-.133.048-.187v.015c.094.188.188.367.274.555.206.328.566.668.867.895.16.12.287.328.487.402v-.02h-.015c-.043-.058-.1-.086-.154-.133a3.445 3.445 0 01-.35-.4 8.76 8.76 0 01-.747-1.218c-.11-.21-.202-.436-.29-.643-.04-.08-.04-.2-.107-.24-.1.146-.247.273-.32.453-.127.288-.14.642-.188 1.01-.027.007-.014 0-.027.014-.214-.052-.287-.274-.367-.46-.2-.475-.233-1.238-.06-1.785.047-.14.247-.582.167-.716-.042-.127-.174-.2-.247-.303a2.478 2.478 0 01-.24-.427c-.16-.374-.24-.788-.414-1.162-.08-.173-.22-.354-.334-.513-.127-.18-.267-.307-.368-.52-.033-.073-.08-.194-.027-.274.014-.054.042-.075.094-.09.088-.072.335.022.422.062.247.1.455.194.662.334.094.066.195.193.315.226h.14c.214.047.455.014.655.073.355.114.675.28.962.46a5.953 5.953 0 012.085 2.286c.08.154.115.295.188.455.14.33.313.663.455.982.14.315.275.636.476.897.1.14.502.213.682.286.133.06.34.115.46.188.23.14.454.3.67.454.11.076.443.243.463.378z" />
+              </svg>
+              <span class="tool-name">SQL</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#217346">
+                <path
+                  d="M23 1.5q.41 0 .7.3.3.29.3.7v19q0 .41-.3.7-.29.3-.7.3H7q-.41 0-.7-.3-.3-.29-.3-.7V18H1q-.41 0-.7-.3-.3-.29-.3-.7V7q0-.41.3-.7Q.58 6 1 6h5V2.5q0-.41.3-.7.29-.3.7-.3zM6 13.28l1.42 2.66h2.14l-2.38-3.87 2.34-3.8H7.46l-1.3 2.4-.05.08-.04.09-.64-1.28-.66-1.29H2.59l2.27 3.82-2.48 3.85h2.16zM14.25 21v-3H7.5v3zm0-4.5v-3.75H12v3.75zm0-5.25V7.5H12v3.75zm0-5.25V3H7.5v3zm8.25 15v-3h-6.75v3zm0-4.5v-3.75h-6.75v3.75zm0-5.25V7.5h-6.75v3.75zm0-5.25V3h-6.75v3Z" />
+              </svg>
+              <span class="tool-name">Excel</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#F2C811">
+                <path
+                  d="M10 12a1 1 0 0 1 1 1v11H4a1 1 0 0 1-1-1V13a1 1 0 0 1 1-1h6Zm-2-.5V7a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v17h-4.5V13a1.5 1.5 0 0 0-1.5-1.5H8Zm5-6V1a1 1 0 0 1 1-1h6a1 1 0 0 1 1 1v22a1 1 0 0 1-1 1h-3.5V7A1.5 1.5 0 0 0 15 5.5h-2Z" />
+              </svg>
+              <span class="tool-name">Power BI</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#150458">
+                <path
+                  d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z" />
+              </svg>
+              <span class="tool-name">Pandas</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#F7931E">
+                <path
+                  d="M15.601 5.53c-1.91.035-3.981.91-5.63 2.56-2.93 2.93-2.083 8.53-1.088 9.525.805.804 6.595 1.843 9.526-1.088a9.74 9.74 0 0 0 .584-.643c.043-.292.205-.66.489-1.106a1.848 1.848 0 0 1-.537.176c-.144.265-.37.55-.676.855-.354.335-.607.554-.76.656a.795.795 0 0 1-.437.152c-.35 0-.514-.308-.494-.924-.22.316-.425.549-.612.7a.914.914 0 0 1-.578.224c-.194 0-.36-.09-.496-.273a1.03 1.03 0 0 1-.193-.507 4.016 4.016 0 0 1-.726.583c-.224.132-.47.197-.74.197-.3 0-.543-.096-.727-.288a.978.978 0 0 1-.257-.524v.004c-.3.276-.564.48-.79.611a1.295 1.295 0 0 1-.649.197.693.693 0 0 1-.571-.275c-.145-.183-.218-.43-.218-.739 0-.464.101-1.02.302-1.67.201-.65.445-1.25.733-1.797l.842-.312a.21.21 0 0 1 .06-.013c.063 0 .116.047.157.14.04.095.061.221.061.38 0 .451-.104.888-.312 1.31-.207.422-.532.873-.974 1.352-.018.23-.027.388-.027.474 0 .193.036.345.106.458.071.113.165.169.282.169a.71.71 0 0 0 .382-.13c.132-.084.333-.26.602-.523.028-.418.187-.798.482-1.142.324-.38.685-.569 1.08-.569.206 0 .37.054.494.16a.524.524 0 0 1 .186.417c0 .458-.486.829-1.459 1.114.088.43.32.646.693.646a.807.807 0 0 0 .417-.117c.129-.076.321-.243.575-.497.032-.252.118-.495.259-.728.182-.3.416-.544.701-.73.285-.185.537-.278.756-.278.276 0 .47.127.58.381l.677-.374h.186l-.292.971c-.15.488-.226.823-.226 1.004 0 .19.067.285.202.285.086 0 .181-.045.285-.137.104-.092.25-.232.437-.42v.001c.143-.155.274-.32.392-.494-.19-.084-.285-.21-.285-.375 0-.17.058-.352.174-.545.116-.194.275-.29.479-.29.172 0 .258.088.258.265 0 .139-.05.338-.149.596.367-.04.687-.32.961-.842l.228-.01c1.059-2.438.828-5.075-.83-6.732-1.019-1.02-2.408-1.5-3.895-1.471zm4.725 8.203a8.938 8.938 0 0 1-1.333 2.151 1.09 1.09 0 0 0-.012.147c0 .168.047.309.14.423.092.113.206.17.34.17.296 0 .714-.264 1.254-.787-.001.04-.003.08-.003.121 0 .146.012.368.036.666l.733-.172c0-.2.003-.357.01-.474.01-.157.033-.33.066-.517.02-.11.07-.216.152-.315l.186-.216a5.276 5.276 0 0 1 .378-.397c.062-.055.116-.099.162-.13a.26.26 0 0 1 .123-.046c.055 0 .083.035.083.106 0 .07-.052.236-.156.497-.194.486-.292.848-.292 1.084 0 .175.046.314.136.418a.45.45 0 0 0 .358.155c.365 0 .803-.269 1.313-.808v-.381c-.361.426-.623.64-.784.64-.109 0-.163-.067-.163-.2 0-.1.065-.316.195-.65.19-.486.285-.836.285-1.048a.464.464 0 0 0-.112-.319.36.36 0 0 0-.282-.127c-.165 0-.354.077-.567.233-.213.156-.5.436-.863.84.053-.262.165-.622.335-1.08l-.809.156a6.54 6.54 0 0 0-.399 1.074c-.04.156-.07.316-.092.48a7.447 7.447 0 0 1-.49.45.38.38 0 0 1-.229.08.208.208 0 0 1-.174-.082.352.352 0 0 1-.064-.222c0-.1.019-.214.056-.343.038-.13.12-.373.249-.731l.308-.849zm-17.21-2.927c-.863-.016-1.67.263-2.261.854-1.352 1.352-1.07 3.827.631 5.527 1.7 1.701 4.95 1.21 5.527.632.467-.466 1.07-3.827-.631-5.527-.957-.957-2.158-1.465-3.267-1.486zm12.285.358h.166v.21H15.4zm.427 0h.166v.865l.46-.455h.195l-.364.362.428.684h-.198l-.357-.575-.164.166v.41h-.166zm1.016 0h.166v.21h-.166zm.481.122h.166v.288h.172v.135h-.172v.717c0 .037.006.062.02.075.012.013.037.02.074.02a.23.23 0 0 0 .078-.01v.141a.802.802 0 0 1-.136.014.23.23 0 0 1-.15-.043.15.15 0 0 1-.052-.123v-.79h-.141v-.136h.141zm-3.562.258c.081 0 .15.012.207.038.057.024.1.061.13.11s.045.106.045.173h-.176c-.006-.111-.075-.167-.208-.167a.285.285 0 0 0-.164.041.134.134 0 0 0-.06.117c0 .035.015.065.045.088.03.024.08.044.15.06l.16.039a.47.47 0 0 1 .224.105c.047.046.07.108.07.186a.3.3 0 0 1-.052.175.327.327 0 0 1-.152.116.585.585 0 0 1-.226.041c-.136 0-.24-.03-.309-.088-.069-.059-.105-.149-.109-.269h.176c.004.037.01.065.017.084a.166.166 0 0 0 .034.054c.044.043.112.065.204.065a.31.31 0 0 0 .177-.045.139.139 0 0 0 .067-.119.116.116 0 0 0-.038-.09.287.287 0 0 0-.124-.055l-.156-.038a1.248 1.248 0 0 1-.159-.05.359.359 0 0 1-.098-.061.22.22 0 0 1-.058-.083.32.32 0 0 1-.016-.108c0-.096.036-.174.109-.232a.45.45 0 0 1 .29-.087zm1.035 0a.46.46 0 0 1 .202.043.351.351 0 0 1 .187.212.577.577 0 0 1 .023.126h-.168a.256.256 0 0 0-.078-.168.242.242 0 0 0-.17-.06.248.248 0 0 0-.155.05.306.306 0 0 0-.1.144.662.662 0 0 0-.034.224.58.58 0 0 0 .035.214.299.299 0 0 0 .101.135.261.261 0 0 0 .157.048c.142 0 .227-.084.256-.252h.167a.519.519 0 0 1-.065.22.35.35 0 0 1-.146.138.464.464 0 0 1-.216.048.448.448 0 0 1-.246-.066.441.441 0 0 1-.161-.192.703.703 0 0 1-.057-.293c0-.085.01-.163.032-.233a.522.522 0 0 1 .095-.182.403.403 0 0 1 .15-.117.453.453 0 0 1 .191-.04zm.603.03h.166v1.046H15.4zm1.443 0h.166v1.046h-.166zm-5.05.618c-.08 0-.2.204-.356.611-.155.407-.308.977-.459 1.71.281-.312.509-.662.683-1.05.175-.387.262-.72.262-.999a.455.455 0 0 0-.036-.197c-.025-.05-.056-.075-.093-.075zm4.662 1.797c-.221 0-.431.188-.629.563-.197.376-.296.722-.296 1.038 0 .12.029.216.088.29a.273.273 0 0 0 .223.111c.221 0 .43-.188.625-.565.196-.377.294-.725.294-1.043a.457.457 0 0 0-.083-.29.269.269 0 0 0-.222-.104zm-2.848.007c-.146 0-.285.11-.417.333-.133.222-.2.51-.2.866.566-.159.849-.452.849-.881 0-.212-.077-.318-.232-.318Z" />
+              </svg>
+              <span class="tool-name">ML</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>Photographer</h3>
+          <div class="tool-grid">
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M23 19a2 2 0 0 1-2 2H3a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h4l2-3h6l2 3h4a2 2 0 0 1 2 2z"></path>
+                <circle cx="12" cy="13" r="4"></circle>
+              </svg>
+              <span class="tool-name">Camera</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#31A8FF">
+                <path
+                  d="M19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-6.99 16.389c0 .051-.029.09-.06.121-.03.02-.06.029-.101.029H6.26c-.11 0-.16-.061-.16-.18V6.44c-.01-.07.04-.13.11-.14h2c.05-.01.11.03.11.08v8.43h4.62c.101 0 .131.049.11.14l-.29 1.739zm6.25-7.859v1.95c0 .08-.05.11-.16.11-.649-.04-1.3.08-1.89.34-.2.09-.39.21-.54.37v5.1c0 .1-.04.14-.13.14h-1.95c-.08.01-.15-.04-.16-.119V11.14c0-.24 0-.49-.01-.75s-.01-.52-.02-.78c-.01-.22-.03-.44-.061-.66-.01-.05.02-.1.07-.11.01-.01.02-.01.04 0h1.75c.1 0 .18.07.21.16.04.07.07.15.08.23.02.1.039.21.05.31.01.11.021.23.021.36.299-.35.66-.64 1.069-.86.46-.25.97-.37 1.49-.36.069-.01.13.04.14.11.001.01.001.02.001.04z" />
+              </svg>
+              <span class="tool-name">Lightroom</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#31A8FF">
+                <path
+                  d="M9.85 8.42c-.37-.15-.77-.21-1.18-.2-.26 0-.49 0-.68.01-.2-.01-.34 0-.41.01v3.36c.14.01.27.02.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03.01-.31-.07-.62-.23-.89-.17-.26-.41-.46-.7-.57zM19.75.3H4.25C1.9.3 0 2.2 0 4.55v14.899c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.391 11.65c-.399.56-.959.98-1.609 1.22-.68.25-1.43.34-2.25.34-.24 0-.4 0-.5-.01s-.24-.01-.43-.01v3.209c.01.07-.04.131-.11.141H5.52c-.08 0-.12-.041-.12-.131V6.42c0-.07.03-.11.1-.11.17 0 .33 0 .56-.01.24-.01.49-.01.76-.02s.56-.01.87-.02c.31-.01.61-.01.91-.01.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.149.42.229.85.229 1.3.001.86-.199 1.57-.6 2.13zm7.091 3.89c-.28.4-.671.709-1.12.891-.49.209-1.09.318-1.811.318-.459 0-.91-.039-1.359-.129-.35-.061-.7-.17-1.02-.32-.07-.039-.121-.109-.111-.189v-1.74c0-.029.011-.07.041-.09.029-.02.06-.01.09.01.39.23.8.391 1.24.49.379.1.779.15 1.18.15.38 0 .65-.051.83-.141.16-.07.27-.24.27-.42 0-.141-.08-.27-.24-.4-.16-.129-.489-.279-.979-.471-.51-.18-.979-.42-1.42-.719-.31-.221-.569-.51-.761-.85-.159-.32-.239-.67-.229-1.021 0-.43.12-.84.341-1.21.25-.4.619-.72 1.049-.92.469-.239 1.059-.349 1.769-.349.41 0 .83.03 1.24.09.3.04.59.12.86.23.039.01.08.05.1.09.01.04.02.08.02.12v1.63c0 .04-.02.08-.05.1-.09.02-.14.02-.18 0-.3-.16-.62-.27-.96-.34-.37-.08-.74-.13-1.12-.13-.2-.01-.41.02-.601.07-.129.03-.24.1-.31.2-.05.08-.08.18-.08.27s.04.18.101.26c.09.11.209.2.34.27.229.12.47.23.709.33.541.18 1.061.43 1.541.73.33.209.6.49.789.83.16.318.24.67.23 1.029.011.471-.129.94-.389 1.331z" />
+              </svg>
+              <span class="tool-name">Photoshop</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 20h9"></path>
+                <path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+              </svg>
+              <span class="tool-name">Editing</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path
+                  d="M12 2a3 3 0 0 0-3 3v5H5a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-6a2 2 0 0 0-2-2h-4V5a3 3 0 0 0-3-3z">
+                </path>
+              </svg>
+              <span class="tool-name">Lighting</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="skill-card reveal">
+          <h3>Videographer</h3>
+          <div class="tool-grid">
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" style="color:#EA77FF">
+                <path
+                  d="M10.15 8.42a2.93 2.93 0 00-1.18-.2 13.9 13.9 0 00-1.09.02v3.36l.39.02h.53c.39 0 .78-.06 1.15-.18.32-.09.6-.28.82-.53.21-.25.31-.59.31-1.03a1.45 1.45 0 00-.93-1.46zM19.75.3H4.25A4.25 4.25 0 000 4.55v14.9c0 2.35 1.9 4.25 4.25 4.25h15.5c2.35 0 4.25-1.9 4.25-4.25V4.55C24 2.2 22.1.3 19.75.3zm-7.09 11.65c-.4.56-.96.98-1.61 1.22-.68.25-1.43.34-2.25.34l-.5-.01-.43-.01v3.21a.12.12 0 01-.11.14H5.82c-.08 0-.12-.04-.12-.13V6.42c0-.07.03-.11.1-.11l.56-.01.76-.02.87-.02.91-.01c.82 0 1.5.1 2.06.31.5.17.96.45 1.34.82.32.32.57.71.73 1.14.15.42.23.85.23 1.3 0 .86-.2 1.57-.6 2.13zm6.82-3.15v1.95c0 .08-.05.11-.16.11a4.35 4.35 0 00-1.92.37c-.19.09-.37.21-.51.37v5.1c0 .1-.04.14-.13.14h-1.97a.14.14 0 01-.16-.12v-5.58l-.01-.75-.02-.78c0-.23-.02-.45-.04-.68a.1.1 0 01.07-.11h1.78c.1 0 .18.07.2.16a3.03 3.03 0 01.13.92c.3-.35.67-.64 1.08-.86a3.1 3.1 0 011.52-.39c.07-.01.13.04.14.11v.04z" />
+              </svg>
+              <span class="tool-name">Premiere Pro</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24">
+                <rect x="1.5" y="1.5" width="21" height="21" rx="5.5" fill="#000" />
+                <path d="M9 6.4 17 12l-3 1.7 3 5.9H9Z" fill="#fff" />
+              </svg>
+              <span class="tool-name">CapCut</span>
+            </div>
+
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <path d="M8 6l-6 6 6 6"></path>
+                <path d="M16 6l6 6-6 6"></path>
+                <path d="M13 3l-2 18"></path>
+              </svg>
+              <span class="tool-name">Storyboard</span>
+            </div>
+            <div class="tool-item">
+              <svg class="tool-logo" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="10"></circle>
+                <circle cx="12" cy="12" r="2.5"></circle>
+                <path d="M12 1.5v4"></path>
+                <path d="M12 18.5v4"></path>
+                <path d="M1.5 12h4"></path>
+                <path d="M18.5 12h4"></path>
+              </svg>
+              <span class="tool-name">Drone</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO -->
+  <section id="portfolio">
+    <div class="wrap">
+      <div class="eyebrow reveal">Karya Terpilih</div>
+      <h2 class="section-title reveal">Portfolio</h2>
+      <p class="section-lede reveal">Proyek data, sesi foto yang mewakili dua sisi portofolio saya.
+      </p>
+
+      <div class="tabs reveal" id="portfolioTabs">
+        <button class="tab active" data-tab="p-data">Data</button>
+        <button class="tab" data-tab="p-photo">Photography</button>
+        <a href="dashboard.html" target="_blank" class="tab tab-link">Dashboard</a>
+      </div>
+
+      <div class="panel active" id="p-data">
+        <div class="grid-3 stagger">
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/sales-analysis.png" alt="Sales Analysis"
+                loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-cat">Data Analysis</div>
+              <div class="proj-title">Case Study — Sales Analysis</div>
+              <div class="proj-desc">Analisis data transaksi ritel (Superstore) mencakup Sales, Profit, Discount, dan
+                Quantity di seluruh Segment, Category, dan Region untuk menemukan pola penjualan.</div>
+              <div class="proj-tags"><span class="tag">Excel</span><span class="tag">Data Cleaning</span><span
+                  class="tag">Pivot Table</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/sales-dashboard.png" alt="Sales Dashboard"
+                loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-cat">Dashboard</div>
+              <div class="proj-title">Case Study — Sales Analytics Dashboard</div>
+              <div class="proj-desc">Dashboard interaktif berbasis PivotTable untuk memantau total Sales &amp; Profit
+                per Segment dan tren bulanan, lengkap dengan filter Month yang dinamis.</div>
+              <div class="proj-tags"><span class="tag">Excel</span><span class="tag">PivotTable</span><span
+                  class="tag">Dashboard</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/advanced-charting.png" alt="Advanced Charting"
+                loading="lazy">
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">Data Visualization</div>
+              <div class="proj-title">Case Study — Advanced Charting Techniques</div>
+              <div class="proj-desc">Membuat kategori kelompok (grouping) Sales dan Profit Margin ke dalam rentang
+                nilai untuk memvisualisasikan distribusi transaksi secara lebih mudah dibaca.</div>
+              <div class="proj-tags"><span class="tag">Excel</span><span class="tag">Grouping</span><span
+                  class="tag">Charting</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/interactive-charts.png" alt="Interactive Charts"
+                loading="lazy">
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">Data Visualization</div>
+              <div class="proj-title">Case Study — Interactive Charts</div>
+              <div class="proj-desc">Dynamic chart dengan Form Control (spin button &amp; scroll bar) untuk melihat
+                tren penjualan harian, serta data validation untuk menampilkan top Sub-Category per Region.</div>
+              <div class="proj-tags"><span class="tag">Excel</span><span class="tag">Form Control</span><span
+                  class="tag">Data Validation</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/time-series.png" alt="Time Series" loading="lazy">
+            </div>
+            <div class="proj-body">
+              <div class="proj-cat">Time Series Analysis</div>
+              <div class="proj-title">Time Series — Kapasitas Pembangkit Listrik PLN</div>
+              <div class="proj-desc">Analisis tren kapasitas terpasang PLN 2009–2021 menurut jenis pembangkit (Air,
+                Uap, Gas, Panas Bumi, Diesel) menggunakan PivotTable dan visualisasi tren tahunan.</div>
+              <div class="proj-tags"><span class="tag">Excel</span><span class="tag">Time Series</span><span
+                  class="tag">Trend Analysis</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/data-analysis-fundamental.png"
+                alt="Data Analysis Fundamental" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-cat">Case Study</div>
+              <div class="proj-title">Menyusun Langkah Analisis Data — Studi Kasus Samsung Indonesia</div>
+              <div class="proj-desc">Menyusun alur kerja Data Analyst mulai dari Exploratory Data Analysis, analisis
+                ketersediaan stok, pemodelan prediktif, analisis pelanggan, hingga visualisasi data.</div>
+              <div class="proj-tags"><span class="tag">EDA</span><span class="tag">Business Case</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/database-introduction.png"
+                alt="Database Introduction" loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-cat">Database</div>
+              <div class="proj-title">Case Study — Database Introduction</div>
+              <div class="proj-desc">Merancang tipe data kolom yang tepat dan menyusun struktur tabel relational
+                database (contoh studi kasus maskapai TerbangAir) sesuai kaidah normalisasi.</div>
+              <div class="proj-tags"><span class="tag">SQL</span><span class="tag">Database Design</span></div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <div class="proj-thumb"><img src="Portofolio Data/thumbs/data-science.png" alt="Data Science"
+                loading="lazy"></div>
+            <div class="proj-body">
+              <div class="proj-cat">Machine Learning</div>
+              <div class="proj-title">Klasifikasi Gender Karakter Animal Crossing: New Horizons</div>
+              <div class="proj-desc">Membangun model Random Forest Classifier untuk memprediksi gender karakter dari
+                fitur Species, Personality, dan Hobby, dengan akurasi model mencapai 98,73%.</div>
+              <div class="proj-tags"><span class="tag">Python</span><span class="tag">Scikit-learn</span><span
+                  class="tag">Random Forest</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-photo">
+        <h3
+          style="font-family:'Manrope',sans-serif;font-weight:700;font-size:16px;color:var(--accent);margin-bottom:16px;">
+          Landscape</h3>
+        <div class="grid-3 stagger" style="margin-bottom:48px;">
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-landscape" src="photos/IMG_1880.jpg" alt="Dokumentasi Ibadah Panggung"
+              loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Event</div>
+              <div class="proj-title">Dokumentasi Ibadah &amp; Panggung Acara</div>
+              <div class="proj-desc">Momen pembicara di atas panggung dengan dekorasi balon tema biru.</div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-landscape" src="photos/IMG_3161.jpg" alt="Suasana Dalam MRT" loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Street</div>
+              <div class="proj-title">Suasana Dalam Kereta</div>
+              <div class="proj-desc">Candid photography penumpang di dalam gerbong, dibingkai melalui pegangan tangan.
+              </div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-landscape" src="photos/IMG_0182.jpg" alt="Foto Kelompok dengan Piala"
+              loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Event</div>
+              <div class="proj-title">Dokumentasi Tim &amp; Prestasi</div>
+              <div class="proj-desc">Foto kelompok bersama koleksi piala hasil kompetisi.</div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-landscape" src="photos/IMG_0588.jpg" alt="Ziarah Makam" loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Documentary</div>
+              <div class="proj-title">Tradisi Ziarah Makam</div>
+              <div class="proj-desc">Momen human interest saat prosesi ziarah dan sembahyang leluhur.</div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-landscape" src="photos/IMG_0598.jpg" alt="Suasana Pemakaman" loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Documentary</div>
+              <div class="proj-title">Suasana Area Pemakaman</div>
+              <div class="proj-desc">Momen reflektif seorang peziarah di tengah kompleks pemakaman.</div>
+            </div>
+          </div>
+        </div>
+
+        <h3
+          style="font-family:'Manrope',sans-serif;font-weight:700;font-size:16px;color:var(--accent);margin-bottom:16px;">
+          Portrait</h3>
+        <div class="grid-4 stagger">
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-portrait" src="photos/IMG_3405.jpg" alt="Dekorasi Kursi Pengantin"
+              loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Wedding</div>
+              <div class="proj-title">Dekorasi Kursi Pelaminan</div>
+              <div class="proj-desc">Detail dekorasi kursi pengantin bernuansa lavender dan tulle putih.</div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-portrait" src="photos/IMG_3465.jpg" alt="Potret Pengantin Hitam Putih"
+              loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Wedding Portrait</div>
+              <div class="proj-title">Potret Pengantin — Black &amp; White</div>
+              <div class="proj-desc">Detail busana dan aksesoris pengantin dengan pencahayaan jendela alami.</div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-portrait" src="photos/IMG_3743.jpg" alt="Potret Pengantin Pria"
+              loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Portrait</div>
+              <div class="proj-title">Potret Pengantin Pria Outdoor</div>
+              <div class="proj-desc">Busana adat serba putih dengan latar dedaunan hijau alami.</div>
+            </div>
+          </div>
+          <div class="proj-card reveal">
+            <img class="photo-thumb photo-portrait" src="photos/IMG_3783.jpg" alt="Potret Pasangan Pengantin"
+              loading="lazy">
+            <div class="proj-body">
+              <div class="proj-cat">Wedding</div>
+              <div class="proj-title">Potret Pasangan Pengantin</div>
+              <div class="proj-desc">Momen hangat pasangan pengantin di sela sesi foto outdoor.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- CERTIFICATE -->
+  <section id="certificate" style="background:var(--surface-container-low);">
+    <div class="wrap">
+      <div class="eyebrow reveal">Sertifikat &amp; Kredensial</div>
+      <h2 class="section-title reveal">Certificate</h2>
+      <p class="section-lede reveal">55 sertifikat dari berbagai penyelenggara, mendukung kompetensi di bidang data dan
+        teknologi.</p>
+
+      <div class="tabs reveal" id="certTabs">
+        <button class="tab active" data-tab="c-dqlab">DQLab <span class="count">33</span></button>
+        <button class="tab" data-tab="c-myskill">MySkill <span class="count">15</span></button>
+        <button class="tab" data-tab="c-microsoft">Microsoft <span class="count">1</span></button>
+        <button class="tab" data-tab="c-huawei">Huawei / Cisco <span class="count">2</span></button>
+        <button class="tab" data-tab="c-lainnya">Lainnya <span class="count">4</span></button>
+      </div>
+
+      <div class="panel active" id="c-dqlab">
+        <div class="cert-grid stagger">
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Science in Retail: Market Basket Analysis</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Science in Marketing: Customer Segmentation</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Science in Finance: Dimension Reduction</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Perlindungan Data Pribadi</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Spike Detection Alerts</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Funnel Conversion Analysis</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Analisis Data COVID-19 di Indonesia</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Business Insight Visualization</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Matplotlib for Beginner — Part 2</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Quality with Python for Beginner</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Margin and Stock Risk</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Spike SKU Feature Design</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">ROI Simulation Modeling</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card cert-card-h reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-body">
+              <div class="cert-title">Credit Risk Analysis</div>
+              <div class="cert-meta">DQLab × Xeratic × UMN</div>
+            </div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Guide to Learn Python with AI at DQLab</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Guide to Learn SQL with AI at DQLab</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Behavior Prediction Modeling</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Science in Marketing: Customer Segmentation with Python - Part 1</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Historical Data Integration</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Python Fundamental for Data Science</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Exploratory Data Analysis with Python for Beginner</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Introduction to Data Science with Python</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Science Project: Analisis Data COVID19 di Dunia & ASEAN</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Project: Eksplorasi Data Ritel menggunakan R</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Project: Fundamental SQL Group By and Having</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Science Challenge with Python</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">SKU Funnel Data Mart</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Fundamental SQL Using SELECT Statement</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Fundamental SQL Using FUNCTION and GROUP BY</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Data Engineer Challenge with SQL</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">SKU Outlier Exploration</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Sales Spike Business Case Overview</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">DQ</div>
+            </div>
+            <div class="cert-title">Statistic using Python for Data Science - Part 1</div>
+            <div class="cert-meta">DQLab × Xeratic × UMN</div>
+          </div>
+        </div>
+      </div>
+      <div class="panel" id="c-myskill">
+        <div class="cert-grid stagger">
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Market Research Agent with OpenClaw</div>
+            <div class="cert-meta">MySkill · AI Agent</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Creating Sales Analytics in Excel</div>
+            <div class="cert-meta">MySkill · Excel</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Interactive Charts</div>
+            <div class="cert-meta">MySkill · Excel</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Time Series Analysis</div>
+            <div class="cert-meta">MySkill · Excel</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Data Visualization in Looker Data Studio</div>
+            <div class="cert-meta">MySkill · Looker Studio</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Introduction to Looker Data Studio</div>
+            <div class="cert-meta">MySkill · Looker Studio</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Data Science Fundamental</div>
+            <div class="cert-meta">MySkill · Data Science</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Data Transformation Advanced</div>
+            <div class="cert-meta">MySkill · Power BI</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Data Transformation Intermediate</div>
+            <div class="cert-meta">MySkill · Power BI</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Data Transformation Basic</div>
+            <div class="cert-meta">MySkill · Power BI</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Python: NumPy Introduction Part 1</div>
+            <div class="cert-meta">MySkill · Python</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Database Introduction</div>
+            <div class="cert-meta">MySkill · SQL</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Data Analysis Fundamental</div>
+            <div class="cert-meta">MySkill · Data Analysis</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Understanding Business Process</div>
+            <div class="cert-meta">MySkill · Basic Data</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Understanding Data</div>
+            <div class="cert-meta">MySkill · Basic Data</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="c-microsoft">
+        <div class="cert-grid stagger">
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">MS</div>
+            </div>
+            <div class="cert-title">Excel Associate — Microsoft 365 Apps</div>
+            <div class="cert-meta">Microsoft Office Specialist · Berlaku 5 tahun</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="c-huawei">
+        <div class="cert-grid stagger">
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">HW</div>
+            </div>
+            <div class="cert-title">Computer Networks</div>
+            <div class="cert-meta">Huawei ICT Academy (CRA Training Program)</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">CI</div>
+            </div>
+            <div class="cert-title">IT Essentials</div>
+            <div class="cert-meta">Cisco Networking Academy (Verified Completion)</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="c-lainnya">
+        <div class="cert-grid stagger">
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">BC</div>
+            </div>
+            <div class="cert-title">Kegiatan Edukasi Literasi Keuangan</div>
+            <div class="cert-meta">Institut Digital Ekonomi LPKIA × PT Bank Central Asia Tbk</div>
+          </div>
+          <div class="cert-card reveal">
+            <div class="cert-top">
+              <div class="cert-badge">TP</div>
+            </div>
+            <div class="cert-title">Juara 2 Kameraman — Video Profil Sekolah</div>
+            <div class="cert-meta">BalaiTIKP Bangka Belitung</div>
+            <div class="cert-card reveal">
+              <div class="cert-top">
+                <div class="cert-badge">SF</div>
+              </div>
+              <div class="cert-title">Computer Network</div>
+              <div class="cert-meta">Sertifikat</div>
+            </div>
+            <div class="cert-card reveal">
+              <div class="cert-top">
+                <div class="cert-badge">SF</div>
+              </div>
+              <div class="cert-title">IT Essentials Update</div>
+              <div class="cert-meta">Sertifikat</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ACHIEVEMENT -->
+  <section id="achievement">
+    <div class="wrap">
+      <div class="eyebrow reveal">Pencapaian</div>
+      <h2 class="section-title reveal">Achievement</h2>
+      <p class="section-lede reveal">Penghargaan dari kompetisi dan kegiatan yang pernah diikuti.</p>
+
+      <div class="ach-card reveal">
+        <div class="ach-icon">🏆</div>
+        <div>
+          <span class="ach-badge">Competition · Film Festival · 2024</span>
+          <h4>Juara 2 (Kameraman) — Lomba Video Profil Sekolah</h4>
+          <p>Diselenggarakan oleh Balai Teknologi Informasi Komunikasi Pendidikan (BTIKP) Dinas Pendidikan Provinsi
+            Kepulauan Bangka Belitung, mewakili SMA Negeri 1 Tanjungpandan. No. Sertifikat 594.3/01/011/BTIKP/2024.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- GEAR -->
+  <section id="gear" style="background:var(--surface-container-low);">
+    <div class="wrap">
+      <div class="eyebrow reveal">Peralatan</div>
+      <h2 class="section-title reveal">My Creative Equipment</h2>
+      <p class="section-lede reveal">Kamera, lensa, dan drone yang digunakan dalam setiap sesi pemotretan dan produksi
+        video.
+        Geser untuk memutar model 3D.</p>
+
+      <div class="reveal" id="gear3d"
+        style="width:100%; height:420px; border-radius:1rem; background:linear-gradient(160deg,#0d1626,#1e293b); margin-bottom:32px; position:relative; overflow:hidden; cursor:grab; box-shadow:0 30px 60px rgba(9,20,38,0.18);">
+        <div
+          style="position:absolute; top:16px; left:20px; z-index:2; color:rgba(255,255,255,0.55); font-family:'Inter',sans-serif; font-size:11.5px; font-weight:600; letter-spacing:0.06em; text-transform:uppercase;">
+          Drag to rotate</div>
+      </div>
+
+      <div class="gear-grid stagger">
+        <div class="gear-card reveal">
+          <div class="gear-thumb"><img src="canon_m50_markii.png" alt="Canon EOS M50 Mark II" loading="lazy"></div>
+          <div class="gear-body">
+            <h5>Canon EOS M50 Mark II</h5>
+            <p>Mirrorless APS-C · 4K video · Dual Pixel AF</p>
+          </div>
+        </div>
+        <div class="gear-card reveal">
+          <div class="gear-thumb"><img src="canon_35mm_lens.png" alt="Canon EF 35mm f/2" loading="lazy"></div>
+          <div class="gear-body">
+            <h5>Canon EF 35mm f/2</h5>
+            <p>Wide prime · street &amp; environmental portrait</p>
+          </div>
+        </div>
+        <div class="gear-card reveal">
+          <div class="gear-thumb"><img src="canon_50mm_lens.png" alt="Canon 50mm f/1.4" loading="lazy"></div>
+          <div class="gear-body">
+            <h5>Canon 50mm f/1.4</h5>
+            <p>Standard prime · portrait, bokeh lembut</p>
+          </div>
+        </div>
+        <div class="gear-card reveal">
+          <div class="gear-thumb"><img src="canon_15_45mm_lens.png" alt="Canon EF-M 15-45mm Kit Lens" loading="lazy">
+          </div>
+          <div class="gear-body">
+            <h5>Canon EF-M 15–45mm Kit Lens</h5>
+            <p>Zoom serbaguna · travel &amp; landscape</p>
+          </div>
+        </div>
+        <div class="gear-card reveal">
+          <div class="gear-thumb"><img src="dji_neo_drone.png" alt="DJI Neo Drone" loading="lazy"></div>
+          <div class="gear-body">
+            <h5>DJI Neo</h5>
+            <p>Drone mini FPV · self-tracking, ringan &amp; praktis untuk konten cepat</p>
+          </div>
+        </div>
+        <div class="gear-card reveal">
+          <div class="gear-thumb"><img src="dji_mini4_pro.png" alt="DJI Mini 4 Pro" loading="lazy"></div>
+          <div class="gear-body">
+            <h5>DJI Mini 4 Pro</h5>
+            <p>Drone 4K HDR · omnidirectional obstacle sensing untuk aerial shot travel &amp; cinematic</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- BLOG -->
+  <section id="blog">
+    <div class="wrap">
+      <div class="eyebrow reveal">Berita &amp; Artikel</div>
+      <h2 class="section-title reveal">Blog</h2>
+      <p class="section-lede reveal">Berita terkini seputar data, fotografi, videografi, dan seputar teknologi kreatif
+        yang relevan dengan pekerjaan saya. Klik kartu untuk membaca artikel aslinya di situs sumber.</p>
+
+      <div class="grid-3 stagger">
+
+        <!-- Artikel 1: Canon EOS R6 V -->
+        <a href="https://www.liputan6.com/tekno/read/7253750/spesifikasi-dan-harga-canon-eos-r6-v-yang-baru-meluncur-di-indonesia"
+          target="_blank" rel="noopener" class="blog-card reveal" id="blog-canon-r6v">
+          <div class="blog-thumb"
+            style="background:linear-gradient(135deg,#1e293b 0%,#334155 50%,#0f172a 100%); display:flex; align-items:center; justify-content:center;">
+            <span style="font-size:52px;">📸</span>
+          </div>
+          <div class="blog-body">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <div class="blog-cat">Fotografi</div>
+              <span
+                style="font-size:10.5px; color:var(--on-surface-variant); background:var(--surface-container); padding:2px 8px; border-radius:12px;">25
+                Mei 2026</span>
+            </div>
+            <div class="blog-title">Canon EOS R6 V Resmi Meluncur di Indonesia, Harga Mulai Rp38,9 Juta</div>
+            <div class="blog-desc">Canon merilis kamera mirrorless full-frame R6 V dengan sensor 32,5MP, kemampuan rekam
+              video 7K open gate, dan kipas pendingin internal untuk sesi rekaman panjang. Hadir bersama lensa RF
+              20-50mm f/4L IS USM PZ.</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+              <span
+                style="font-size:11px; font-weight:700; color:var(--accent); background:var(--tertiary-fixed); padding:3px 10px; border-radius:6px;">Liputan6
+                Tekno</span>
+              <span class="blog-more" style="font-size:12px; font-weight:600; color:var(--accent);">Baca Selengkapnya
+                →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Artikel 2: Regulasi Drone Indonesia -->
+        <a href="https://www.hukumonline.com/berita/a/ruu-pengelolaan-ruang-udara-jadi-uu--atur-drone-hingga-penegakan-hukum-lt69253d96686ae/"
+          target="_blank" rel="noopener" class="blog-card reveal" id="blog-drone-regulasi">
+          <div class="blog-thumb"
+            style="background:linear-gradient(135deg,#065f46 0%,#047857 50%,#064e3b 100%); display:flex; align-items:center; justify-content:center;">
+            <span style="font-size:52px;">🚁</span>
+          </div>
+          <div class="blog-body">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <div class="blog-cat">Drone &amp; Regulasi</div>
+              <span
+                style="font-size:10.5px; color:var(--on-surface-variant); background:var(--surface-container); padding:2px 8px; border-radius:12px;">25
+                Nov 2025</span>
+            </div>
+            <div class="blog-title">RUU Pengelolaan Ruang Udara Disahkan Jadi UU, Atur Drone hingga Penegakan Hukum
+            </div>
+            <div class="blog-desc">DPR resmi mengesahkan UU Pengelolaan Ruang Udara yang untuk pertama kalinya
+              memberi payung hukum komprehensif bagi pengoperasian drone di Indonesia, termasuk registrasi, batas
+              ketinggian, dan sanksi pidana.</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+              <span
+                style="font-size:11px; font-weight:700; color:var(--accent); background:var(--tertiary-fixed); padding:3px 10px; border-radius:6px;">Hukumonline</span>
+              <span class="blog-more" style="font-size:12px; font-weight:600; color:var(--accent);">Baca Selengkapnya
+                →</span>
+            </div>
+          </div>
+        </a>
+
+        <!-- Artikel 3: Power BI Kesalahan Umum -->
+        <a href="https://codingstudio.id/blog/belajar-power-bi/" target="_blank" rel="noopener" class="blog-card reveal"
+          id="blog-power-bi">
+          <div class="blog-thumb"
+            style="background:linear-gradient(135deg,#1e3a5f 0%,#2563eb 50%,#1e40af 100%); display:flex; align-items:center; justify-content:center;">
+            <span style="font-size:52px;">📈</span>
+          </div>
+          <div class="blog-body">
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-bottom:8px;">
+              <div class="blog-cat">Data Visualization</div>
+              <span
+                style="font-size:10.5px; color:var(--on-surface-variant); background:var(--surface-container); padding:2px 8px; border-radius:12px;">Mar
+                2026</span>
+            </div>
+            <div class="blog-title">Belajar Power BI: Panduan Lengkap dari Dasar hingga Mahir
+            </div>
+            <div class="blog-desc">Mengulas kesalahan umum pemula seperti dashboard yang terlalu kompleks, lupa
+              membersihkan data sebelum visualisasi, dan salah memilih jenis chart, lengkap dengan strategi belajar
+              Power BI bertahap.</div>
+            <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
+              <span
+                style="font-size:11px; font-weight:700; color:var(--accent); background:var(--tertiary-fixed); padding:3px 10px; border-radius:6px;">CodingStudio</span>
+              <span class="blog-more" style="font-size:12px; font-weight:600; color:var(--accent);">Baca Selengkapnya
+                →</span>
+            </div>
+          </div>
+        </a>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" style="background:var(--surface-container-low);">
+    <div class="wrap">
+      <div class="eyebrow reveal">Hubungi Saya</div>
+      <h2 class="section-title reveal">Let's Work Together</h2>
+      <p class="section-lede reveal">Tertarik berkolaborasi untuk proyek data atau sesi foto/video? Kirim pesan lewat
+        form di
+        bawah.</p>
+
+      <div class="contact-grid reveal">
+        <form id="contactForm" onsubmit="return sendWhatsApp(event);">
+          <div class="field"><label>Nama</label><input type="text" id="cf-name" placeholder="Nama lengkap" required />
+          </div>
+          <div class="field"><label>Email</label><input type="email" id="cf-email" placeholder="nama@email.com"
+              required /></div>
+          <div class="field"><label>Subject</label><input type="text" id="cf-subject" placeholder="Topik pesan" /></div>
+          <div class="field"><label>Message</label><textarea rows="5" id="cf-message"
+              placeholder="Tulis pesan kamu di sini..." required></textarea></div>
+          <button type="submit" class="btn-primary" style="border:none; cursor:pointer;">Kirim via WhatsApp</button>
+          <p class="form-hint" style="font-size:12px;color:var(--on-surface-variant);margin-top:10px;">Pesan akan
+            dikirim
+            langsung ke WhatsApp saya (+62 859-2475-1273).</p>
+        </form>
+
+        <div class="contact-info-card">
+          <h4>Informasi Kontak</h4>
+          <div class="contact-row"><b>Email</b> <a
+              href="mailto:raffy.dwi.febrian@gmail.com">raffy.dwi.febrian@gmail.com</a></div>
+          <div class="contact-row"><b>WhatsApp</b> <a href="https://wa.me/6285924751273" target="_blank"
+              rel="noopener">+62 859-2475-1273</a></div>
+          <div class="contact-row"><b>LinkedIn</b> <a href="https://www.linkedin.com/in/raffy-dwi-febrian-070673395/"
+              target="_blank" rel="noopener">/in/raffy-dwi-febrian-070673395</a></div>
+          <div class="contact-row"><b>GitHub</b> /raffyfebrian</div>
+          <div class="contact-row"><b>Instagram</b> <a href="https://www.instagram.com/raffyfebriann_/" target="_blank"
+              rel="noopener">@raffyfebriann_</a></div>
+          <div class="contact-row"><b>Lokasi</b> Kep. Bangka Belitung, Indonesia</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <a href="#hero" class="floating-top" id="floatingTop" aria-label="Kembali ke atas">↑</a>
+  <footer>
+    <div class="wrap">
+      <div class="footer-top reveal">
+        <div>
+          <div class="footer-logo">Raffy Dwi Febrian</div>
+          <p style="font-size:13px; max-width:280px;">Data • Photographer • Videographer — mengubah data menjadi
+            insight dan momen menjadi cerita visual.</p>
+        </div>
+        <div class="footer-links">
+          <a href="#hero">Home</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#certificate">Certificate</a>
+          <a href="#blog">Blog</a>
+          <a href="#contact">Contact</a>
+        </div>
+        <div class="footer-social">
+          <a href="https://www.linkedin.com/in/raffy-dwi-febrian-070673395/" target="_blank" rel="noopener"
+            title="LinkedIn">in</a>
+          <a href="#" title="GitHub">gh</a>
+          <a href="https://www.instagram.com/raffyfebriann_/" target="_blank" rel="noopener" title="Instagram">ig</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Raffy Dwi Febrian. All rights reserved.</span>
+        <a href="#hero" class="back-top">Back to Top ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    function updateMobileToggleLabel() {
+      var label = document.querySelector('.toggle-label');
+      if (!label) return;
+      var isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+      label.textContent = isDark ? 'Mode Terang' : 'Mode Gelap';
+    }
+
+    function toggleTheme() {
+      var current = document.documentElement.getAttribute('data-theme') === 'dark' ? 'dark' : 'light';
+      var next = current === 'dark' ? 'light' : 'dark';
+      document.documentElement.setAttribute('data-theme', next);
+      localStorage.setItem('theme', next);
+      updateMobileToggleLabel();
+    }
+
+    (function () {
+      var bar = document.getElementById('scrollProgress');
+      var topBtn = document.getElementById('floatingTop');
+      var onScroll = function () {
+        var h = document.documentElement;
+        var max = h.scrollHeight - h.clientHeight;
+        var p = max > 0 ? (h.scrollTop / max) * 100 : 0;
+        if (bar) bar.style.width = p + '%';
+        if (topBtn) {
+          topBtn.style.setProperty('--p', p.toFixed(2));
+          topBtn.classList.toggle('show', h.scrollTop > 400);
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    (function () {
+      var pre = document.getElementById('preloader');
+      if (!pre) return;
+      var hide = function () {
+        pre.classList.add('hidden');
+      };
+      if (document.readyState === 'complete') {
+        setTimeout(hide, 300);
+      } else {
+        window.addEventListener('load', function () { setTimeout(hide, 300); });
+        setTimeout(hide, 2500);
+      }
+    })();
+
+    document.querySelectorAll('.theme-toggle svg, .mobile-theme-toggle svg').forEach(function (ic) {
+      ic.classList.remove('theme-spin');
+      void ic.offsetWidth;
+      ic.classList.add('theme-spin');
+    });
+
+    updateMobileToggleLabel();
+
+    function bindTabs(containerId) {
+      const container = document.getElementById(containerId);
+      const tabs = container.querySelectorAll('.tab');
+      tabs.forEach(tab => {
+        tab.addEventListener('click', () => {
+          tabs.forEach(t => t.classList.remove('active'));
+          tab.classList.add('active');
+          const section = tab.closest('section');
+          section.querySelectorAll('.panel').forEach(p => p.classList.remove('active'));
+          section.querySelector('#' + tab.dataset.tab).classList.add('active');
+        });
+      });
+    }
+    bindTabs('portfolioTabs');
+    bindTabs('certTabs');
+
+    function sendWhatsApp(e) {
+      e.preventDefault();
+      var name = document.getElementById('cf-name').value.trim();
+      var email = document.getElementById('cf-email').value.trim();
+      var subject = document.getElementById('cf-subject').value.trim();
+      var message = document.getElementById('cf-message').value.trim();
+      var text = 'Halo Raffy, saya ' + name + '.\n' +
+        (email ? 'Email: ' + email + '\n' : '') +
+        (subject ? 'Subjek: ' + subject + '\n' : '') +
+        '\n' + message;
+      var url = 'https://wa.me/6285924751273?text=' + encodeURIComponent(text);
+      window.open(url, '_blank', 'noopener');
+      return false;
+    }
+
+    (function () {
+      var nav = document.querySelector('.nav-links');
+      if (!nav) return;
+      var links = Array.prototype.slice.call(nav.querySelectorAll('a'));
+      if (!links.length) return;
+
+      var pill = document.createElement('span');
+      pill.className = 'nav-pill';
+      nav.insertBefore(pill, nav.firstChild);
+
+      function setPill(el, animate) {
+        if (!el) return;
+        var nr = nav.getBoundingClientRect();
+        var r = el.getBoundingClientRect();
+        pill.style.left = (r.left - nr.left + nav.scrollLeft) + 'px';
+        pill.style.width = r.width + 'px';
+        if (animate) {
+          pill.classList.remove('move');
+          void pill.offsetWidth;
+          pill.classList.add('move');
+        }
+      }
+
+      function activeLink() {
+        return nav.querySelector('a.active');
+      }
+
+      function setActive(id) {
+        links.forEach(function (a) {
+          a.classList.toggle('active', a.getAttribute('href') === '#' + id);
+        });
+        setPill(activeLink(), false);
+      }
+
+      links.forEach(function (a) {
+        a.addEventListener('mouseenter', function () {
+          setPill(a, true);
+        });
+      });
+
+      nav.addEventListener('mouseleave', function () {
+        setPill(activeLink(), true);
+      });
+
+      var ids = links.map(function (a) { return a.getAttribute('href').slice(1); });
+      var sections = ids.map(function (id) { return document.getElementById(id); }).filter(Boolean);
+
+      function onScroll() {
+        var pos = window.scrollY + window.innerHeight * 0.3;
+        var current = ids[0];
+        sections.forEach(function (sec, i) {
+          if (sec.offsetTop <= pos) current = ids[i];
+        });
+        setActive(current);
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', function () {
+        setPill(activeLink(), false);
+      });
+
+      setActive(ids[0]);
+      requestAnimationFrame(function () {
+        pill.classList.add('ready');
+      });
+      onScroll();
+    })();
+
+    (function () {
+      var cards = document.querySelectorAll('.card3d');
+      if (!cards.length) return;
+      cards.forEach(function (card) {
+        var inner = card.querySelector('.card3d-inner');
+        var raf = null;
+
+        function onMove(e) {
+          var r = card.getBoundingClientRect();
+          var px = (e.clientX - r.left) / r.width;
+          var py = (e.clientY - r.top) / r.height;
+          var rx = (0.5 - py) * 14;
+          var ry = (px - 0.5) * 14;
+          if (raf) cancelAnimationFrame(raf);
+          raf = requestAnimationFrame(function () {
+            inner.style.transform = 'rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+          });
+        }
+
+        function onLeave() {
+          if (raf) cancelAnimationFrame(raf);
+          inner.style.transform = 'rotateX(0deg) rotateY(0deg)';
+        }
+
+        card.addEventListener('mousemove', onMove);
+        card.addEventListener('mouseleave', onLeave);
+      });
+    })();
+
+    (function () {
+      var tiltables = document.querySelectorAll('.cert-card, .proj-card');
+      if (!tiltables.length || !window.matchMedia('(hover: hover)').matches) return;
+
+      tiltables.forEach(function (card) {
+        var raf = null;
+        var glow = null;
+        if (card.classList.contains('proj-card')) {
+          glow = document.createElement('div');
+          glow.className = 'proj-glow';
+          card.appendChild(glow);
+        }
+        card.style.willChange = 'transform';
+
+        function onMove(e) {
+          var r = card.getBoundingClientRect();
+          var px = (e.clientX - r.left) / r.width;
+          var py = (e.clientY - r.top) / r.height;
+          if (glow) {
+            glow.style.setProperty('--mx', (px * 100).toFixed(1) + '%');
+            glow.style.setProperty('--my', (py * 100).toFixed(1) + '%');
+          }
+          var rx = (0.5 - py) * 8;
+          var ry = (px - 0.5) * 8;
+          if (raf) cancelAnimationFrame(raf);
+          raf = requestAnimationFrame(function () {
+            card.style.transform = 'perspective(900px) translateY(-4px) rotateX(' + rx.toFixed(2) + 'deg) rotateY(' + ry.toFixed(2) + 'deg)';
+          });
+        }
+
+        function onLeave() {
+          if (raf) cancelAnimationFrame(raf);
+          card.style.transform = '';
+        }
+
+        card.addEventListener('mousemove', onMove);
+        card.addEventListener('mouseleave', onLeave);
+      });
+    })();
+
+    (function () {
+      var projFiles = {
+        'Sales Analysis': 'Portofolio Data/Case Study 1 - Sales Analysis.xlsx',
+        'Sales Dashboard': 'Portofolio Data/Case Study 2 - Sales Analytics Dashboard.xlsx',
+        'Advanced Charting': 'Portofolio Data/Case Study_Advanced Charting Techniques.xlsx',
+        'Interactive Charts': 'Portofolio Data/Case Study_Interactive Charts.xlsx',
+        'Time Series': 'Portofolio Data/Time Series.xlsx',
+        'Data Analysis Fundamental': 'Portofolio Data/1. Data Analysis Fundamental.pptx',
+        'Database Introduction': 'Portofolio Data/Case Study_Database Introduction.pptx',
+        'Data Science': 'Portofolio Data/Portofolio Data Science .pdf'
+      };
+
+      var pData = document.getElementById('p-data');
+      if (pData) {
+        pData.querySelectorAll('.proj-card').forEach(function (card) {
+          var thumb = card.querySelector('.proj-thumb');
+          if (!thumb) return;
+          var file = projFiles[thumb.textContent.trim()];
+          if (!file) return;
+          card.classList.add('is-link');
+          card.addEventListener('click', function () {
+            window.open(file, '_blank');
+          });
+        });
+      }
+
+      var certFiles = {
+        'Data Science in Retail: Market Basket Analysis': 'sertificate/certificate-DQLABMLMBAFFQAMA.pdf',
+        'Data Science in Marketing: Customer Segmentation': 'sertificate/certificate-DQLABMLMKTJONQIH.pdf',
+        'Data Science in Finance: Dimension Reduction': 'sertificate/certificate-DQLABPCADRQOUAFK.pdf',
+        'Perlindungan Data Pribadi': 'sertificate/certificate-DQLABPDPKPRVEFRRG.pdf',
+        'Spike Detection Alerts': 'sertificate/certificate-DQLABSPDAFVBSUG.pdf',
+        'Funnel Conversion Analysis': 'sertificate/certificate-DQLABSSBCOMMHFLL.pdf',
+        'Analisis Data COVID-19 di Indonesia': 'sertificate/certificate-DQLABAPL3EPOORD.pdf',
+        'Business Insight Visualization': 'sertificate/certificate-DQLABBIVMFIEUD.pdf',
+        'Matplotlib for Beginner — Part 2': 'sertificate/certificate-DQLABINTP1GQBOHQ.pdf',
+        'Data Quality with Python for Beginner': 'sertificate/certificate-DQLABDVIZ2NGOIKN.pdf',
+        'Margin and Stock Risk': 'sertificate/certificate-DQLABMSRBCCSWC.pdf',
+        'Spike SKU Feature Design': 'sertificate/certificate-DQLABSSKUFDUNFKCI.pdf',
+        'ROI Simulation Modeling': 'sertificate/certificate-DQLABROISMLNLTLD.pdf',
+        'Credit Risk Analysis': 'sertificate/certificate-DQLABMLFCRKVGBNQ.pdf',
+        'Market Research Agent with OpenClaw': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-48Y7y6OuyHYGT1Z55AWv.pdf',
+        'Creating Sales Analytics in Excel': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-qVD8cpXECmLVShO5xQea.pdf',
+        'Interactive Charts': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-PTfBQ5DVRp4tKYzaWpgq.pdf',
+        'Time Series Analysis': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-vMOwo6BWpmAw7h0T7PYL.pdf',
+        'Data Visualization in Looker Data Studio': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-keYLuMfjG9LTe5mWWCNN.pdf',
+        'Introduction to Looker Data Studio': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-wCQAWXmIYvaP6TdybaGv.pdf',
+        'Data Science Fundamental': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-8rTFc2NQxES2r9LB2IS9.pdf',
+        'Data Transformation Advanced': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-BsBOZ6AbnmQ4JWT4lUUl.pdf',
+        'Data Transformation Intermediate': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-VwAmhWZxr9jYB4Pqcz9y.pdf',
+        'Data Transformation Basic': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-HWKX31PjNhNKcJpQGuEz.pdf',
+        'Python: NumPy Introduction Part 1': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-egM1yuDdGJLUMECQK3KY.pdf',
+        'Database Introduction': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-i1Lm6LgTM6Vi6QTTGPO3.pdf',
+        'Data Analysis Fundamental': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-Knm6AK1Jx9GikYdpW1bZ.pdf',
+        'Understanding Business Process': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-obyTF7zvMLPnsQwPSPlO.pdf',
+        'Understanding Data': 'sertificate/3mtlddr2yBUMERDmuZRwol3fm6i1-Sz7uVaXHNt6YtwBOypdf.pdf',
+        'Guide to Learn Python with AI at DQLab': 'sertificate/certificate-DQLABAI001SPLGQN.pdf',
+        'Guide to Learn SQL with AI at DQLab': 'sertificate/certificate-DQLABAI003SBFVOQ.pdf',
+        'Behavior Prediction Modeling': 'sertificate/certificate-DQLABBPMODTVDCUR.pdf',
+        'Data Science in Marketing: Customer Segmentation with Python - Part 1': 'sertificate/certificate-DQLABDSCS1KLHSTK.pdf',
+        'Historical Data Integration': 'sertificate/certificate-DQLABHDITLOORD.pdf',
+        'Python Fundamental for Data Science': 'sertificate/certificate-DQLABINTP1DUNHJJ.pdf',
+        'Exploratory Data Analysis with Python for Beginner': 'sertificate/certificate-DQLABINTP1GUONBB.pdf',
+        'Introduction to Data Science with Python': 'sertificate/certificate-DQLABINTP1VHRATP.pdf',
+        'Data Science Project: Analisis Data COVID19 di Dunia & ASEAN': 'sertificate/certificate-DQLABINTP1WOFQCA.pdf',
+        'Project: Eksplorasi Data Ritel menggunakan R': 'sertificate/certificate-DQLABPEDTRHDLWVN.pdf',
+        'Project: Fundamental SQL Group By and Having': 'sertificate/certificate-DQLABPFSQ2MFRJUF.pdf',
+        'Data Science Challenge with Python': 'sertificate/certificate-DQLABPRJC2FMSUDE.pdf',
+        'SKU Funnel Data Mart': 'sertificate/certificate-DQLABSKUFDMHKUWQQ.pdf',
+        'Fundamental SQL Using SELECT Statement': 'sertificate/certificate-DQLABSQLT1GIMSWT.pdf',
+        'Fundamental SQL Using FUNCTION and GROUP BY': 'sertificate/certificate-DQLABSQLT2PIFEDW.pdf',
+        'Data Engineer Challenge with SQL': 'sertificate/certificate-DQLABSQLTSNGOPUV.pdf',
+        'SKU Outlier Exploration': 'sertificate/certificate-DQLABSSBCOHHFSHB.pdf',
+        'Sales Spike Business Case Overview': 'sertificate/certificate-DQLABSSBCOQDDQAD.pdf',
+        'Statistic using Python for Data Science - Part 1': 'sertificate/certificate-DQLABSWP1SFEEAR.pdf',
+        'Computer Network': 'sertificate/Computer network.png',
+        'IT Essentials Update': 'sertificate/ITEssentialsUpdate20260309-31-w19p00.pdf',
+        'Excel Associate — Microsoft 365 Apps': 'sertificate/Sertifikat Microsoft.pdf',
+        'Computer Networks': 'sertificate/CRA Training Program.png',
+        'IT Essentials': 'sertificate/IT_Essentials_certificate_raffy-dwi-febrian-gmail-com_8d9382cf-29bb-4f36-bf88-231a8a930118.pdf',
+        'Kegiatan Edukasi Literasi Keuangan': 'sertificate/Raffy Dwi Febrian BCA.pdf',
+        'Juara 2 Kameraman — Video Profil Sekolah': 'sertificate/SERTIFIKAT - Raffy Dwi Febrian.pdf'
+      };
+
+      document.querySelectorAll('.cert-card').forEach(function (card) {
+        var title = card.querySelector('.cert-title');
+        if (!title) return;
+        var file = certFiles[title.textContent.trim()];
+        if (!file) return;
+        card.classList.add('is-link');
+        card.addEventListener('click', function () {
+          openCertViewer(file, card.querySelector('.cert-title').textContent.trim());
+        });
+      });
+    })();
+  </script>
+
+  <script src="https://ajax.googleapis.com/ajax/libs/threejs/r125/three.min.js"></script>
+  <script>
+    (function () {
+      const container = document.getElementById('gear3d');
+      if (!container) return;
+
+      const width = container.clientWidth || window.innerWidth;
+      const height = container.clientHeight || 420;
+
+      const scene = new THREE.Scene();
+      const camera = new THREE.PerspectiveCamera(45, width / height, 0.1, 1000);
+      camera.position.set(0, 0, 11);
+
+      const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+      renderer.setSize(width, height);
+      renderer.setPixelRatio(window.devicePixelRatio);
+      container.appendChild(renderer.domElement);
+
+      const ambientLight = new THREE.AmbientLight(0xffffff, 0.45);
+      scene.add(ambientLight);
+      const keyLight = new THREE.PointLight(0x4f46e5, 2, 24);
+      keyLight.position.set(6, 6, 6);
+      scene.add(keyLight);
+      const blueFill = new THREE.PointLight(0x00aaff, 1.4, 18);
+      blueFill.position.set(-6, -2, 4);
+      scene.add(blueFill);
+      const rimLight = new THREE.DirectionalLight(0xffffff, 1.1);
+      rimLight.position.set(0, 10, -5);
+      scene.add(rimLight);
+
+      const bodyMat = new THREE.MeshPhongMaterial({ color: 0x121212, shininess: 100 });
+      const lensMat = new THREE.MeshPhongMaterial({ color: 0x1a1a1a, shininess: 80 });
+      const glassMat = new THREE.MeshPhongMaterial({ color: 0x4f46e5, transparent: true, opacity: 0.4, shininess: 150 });
+      const mountMat = new THREE.MeshPhongMaterial({ color: 0x333333 });
+      const droneBodyMat = new THREE.MeshPhongMaterial({ color: 0xe5e7eb, shininess: 60 });
+      const droneArmMat = new THREE.MeshPhongMaterial({ color: 0x2a2a2a, shininess: 40 });
+      const propMat = new THREE.MeshPhongMaterial({ color: 0x9ca3af, transparent: true, opacity: 0.55, shininess: 30 });
+      const gimbalMat = new THREE.MeshPhongMaterial({ color: 0x4f46e5, shininess: 120 });
+
+      const mainGroup = new THREE.Group();
+      scene.add(mainGroup);
+      const floaters = [];
+
+      const bodyGroup = new THREE.Group();
+      const bodyBase = new THREE.Mesh(new THREE.BoxGeometry(1.6, 1.0, 0.7), bodyMat);
+      const bodyMount = new THREE.Mesh(new THREE.CylinderGeometry(0.45, 0.45, 0.1, 32), mountMat);
+      bodyMount.rotation.x = Math.PI / 2;
+      bodyMount.position.z = 0.35;
+      const hump = new THREE.Mesh(new THREE.BoxGeometry(0.5, 0.3, 0.4), bodyMat);
+      hump.position.y = 0.5;
+      bodyGroup.add(bodyBase, bodyMount, hump);
+      bodyGroup.position.x = -4.4;
+      mainGroup.add(bodyGroup);
+      floaters.push({ g: bodyGroup, speed: 1.0, offset: 0 });
+
+      const lens1Group = new THREE.Group();
+      const l1Main = new THREE.Mesh(new THREE.CylinderGeometry(0.35, 0.35, 0.5, 32), lensMat);
+      const l1Glass = new THREE.Mesh(new THREE.SphereGeometry(0.28, 32, 32, 0, Math.PI * 2, 0, Math.PI / 2), glassMat);
+      l1Main.rotation.x = Math.PI / 2;
+      l1Glass.rotation.x = Math.PI / 2;
+      l1Glass.position.z = 0.25;
+      lens1Group.add(l1Main, l1Glass);
+      lens1Group.position.x = -2.6;
+      mainGroup.add(lens1Group);
+      floaters.push({ g: lens1Group, speed: 0.8, offset: 1 });
+
+      const lens2Group = new THREE.Group();
+      const l2Main = new THREE.Mesh(new THREE.CylinderGeometry(0.4, 0.4, 0.65, 32), lensMat);
+      const l2Glass = new THREE.Mesh(new THREE.SphereGeometry(0.32, 32, 32, 0, Math.PI * 2, 0, Math.PI / 2), glassMat);
+      l2Main.rotation.x = Math.PI / 2;
+      l2Glass.rotation.x = Math.PI / 2;
+      l2Glass.position.z = 0.32;
+      lens2Group.add(l2Main, l2Glass);
+      lens2Group.position.x = -1.3;
+      mainGroup.add(lens2Group);
+      floaters.push({ g: lens2Group, speed: 1.2, offset: 2 });
+
+      const lens3Group = new THREE.Group();
+      const l3Main = new THREE.Mesh(new THREE.CylinderGeometry(0.42, 0.42, 0.9, 32), lensMat);
+      const l3Glass = new THREE.Mesh(new THREE.SphereGeometry(0.35, 32, 32, 0, Math.PI * 2, 0, Math.PI / 2), glassMat);
+      l3Main.rotation.x = Math.PI / 2;
+      l3Glass.rotation.x = Math.PI / 2;
+      l3Glass.position.z = 0.45;
+      lens3Group.add(l3Main, l3Glass);
+      lens3Group.position.x = 0.1;
+      mainGroup.add(lens3Group);
+      floaters.push({ g: lens3Group, speed: 0.9, offset: 3 });
+
+      function buildDrone(scale, propColor) {
+        const g = new THREE.Group();
+        const body = new THREE.Mesh(new THREE.BoxGeometry(0.5 * scale, 0.14 * scale, 0.5 * scale), droneBodyMat);
+        g.add(body);
+
+        const gimbalStrut = new THREE.Mesh(new THREE.BoxGeometry(0.06 * scale, 0.18 * scale, 0.06 * scale), droneArmMat);
+        gimbalStrut.position.set(0, -0.16 * scale, 0.2 * scale);
+        g.add(gimbalStrut);
+        const gimbalCam = new THREE.Mesh(new THREE.SphereGeometry(0.1 * scale, 16, 16), gimbalMat);
+        gimbalCam.position.set(0, -0.27 * scale, 0.2 * scale);
+        g.add(gimbalCam);
+
+        const armPositions = [
+          [0.45 * scale, 0, 0.45 * scale],
+          [-0.45 * scale, 0, 0.45 * scale],
+          [0.45 * scale, 0, -0.45 * scale],
+          [-0.45 * scale, 0, -0.45 * scale]
+        ];
+        const propMeshes = [];
+        armPositions.forEach(pos => {
+          const arm = new THREE.Mesh(new THREE.BoxGeometry(0.62 * scale, 0.05 * scale, 0.05 * scale), droneArmMat);
+          const angle = Math.atan2(pos[2], pos[0]);
+          arm.position.set(pos[0] * 0.55, 0, pos[2] * 0.55);
+          arm.rotation.y = -angle;
+          g.add(arm);
+
+          const motor = new THREE.Mesh(new THREE.CylinderGeometry(0.07 * scale, 0.07 * scale, 0.09 * scale, 12), droneArmMat);
+          motor.position.set(pos[0], 0.03 * scale, pos[2]);
+          g.add(motor);
+
+          const prop = new THREE.Mesh(new THREE.CylinderGeometry(0.2 * scale, 0.2 * scale, 0.012 * scale, 20), propMat.clone());
+          prop.position.set(pos[0], 0.08 * scale, pos[2]);
+          g.add(prop);
+          propMeshes.push(prop);
+        });
+
+        return { group: g, props: propMeshes };
+      }
+
+      const droneNeo = buildDrone(0.9, 0x9ca3af);
+      droneNeo.group.position.x = 1.9;
+      mainGroup.add(droneNeo.group);
+      floaters.push({ g: droneNeo.group, speed: 1.1, offset: 4 });
+
+      const droneMini = buildDrone(1.25, 0x9ca3af);
+      droneMini.group.position.x = 4.0;
+      mainGroup.add(droneMini.group);
+      floaters.push({ g: droneMini.group, speed: 0.85, offset: 5 });
+
+      mainGroup.position.x = -0.2;
+
+      let isDragging = false;
+      let previousMouseX = 0;
+      let previousMouseY = 0;
+
+      container.addEventListener('mousedown', (e) => {
+        isDragging = true;
+        previousMouseX = e.clientX;
+        previousMouseY = e.clientY;
+        container.style.cursor = 'grabbing';
+      });
+      window.addEventListener('mouseup', () => { isDragging = false; container.style.cursor = 'grab'; });
+      window.addEventListener('mousemove', (e) => {
+        if (isDragging) {
+          const deltaX = e.clientX - previousMouseX;
+          const deltaY = e.clientY - previousMouseY;
+          mainGroup.rotation.y += deltaX * 0.01;
+          mainGroup.rotation.x += deltaY * 0.01;
+          previousMouseX = e.clientX;
+          previousMouseY = e.clientY;
+        }
+      });
+      container.addEventListener('touchstart', (e) => {
+        isDragging = true;
+        previousMouseX = e.touches[0].clientX;
+        previousMouseY = e.touches[0].clientY;
+      }, { passive: true });
+      window.addEventListener('touchend', () => isDragging = false);
+      window.addEventListener('touchmove', (e) => {
+        if (isDragging && e.touches.length) {
+          const deltaX = e.touches[0].clientX - previousMouseX;
+          const deltaY = e.touches[0].clientY - previousMouseY;
+          mainGroup.rotation.y += deltaX * 0.01;
+          mainGroup.rotation.x += deltaY * 0.01;
+          previousMouseX = e.touches[0].clientX;
+          previousMouseY = e.touches[0].clientY;
+        }
+      }, { passive: true });
+
+      function animate() {
+        requestAnimationFrame(animate);
+        const time = Date.now() * 0.001;
+        if (!isDragging) {
+          mainGroup.rotation.y += 0.004;
+        }
+        floaters.forEach(f => {
+          f.g.position.y = Math.sin(time * f.speed + f.offset) * 0.1;
+        });
+        droneNeo.props.forEach(p => p.rotation.y += 0.6);
+        droneMini.props.forEach(p => p.rotation.y += 0.5);
+        renderer.render(scene, camera);
+      }
+
+      window.addEventListener('resize', () => {
+        const w = container.clientWidth || window.innerWidth;
+        const h = container.clientHeight || 420;
+        renderer.setSize(w, h);
+        camera.aspect = w / h;
+        camera.updateProjectionMatrix();
+      });
+
+      animate();
+    })();
+  </script>
+  <script>
+    (function () {
+      var header = document.querySelector('header');
+      if (!header) return;
+      var onScroll = function () {
+        if (window.scrollY > 10) {
+          header.classList.add('scrolled');
+        } else {
+          header.classList.remove('scrolled');
+        }
+      };
+      window.addEventListener('scroll', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    (function () {
+      var img = document.querySelector('.hero-portrait-img');
+      if (!img) return;
+      var ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () {
+          var y = window.scrollY;
+          if (y < window.innerHeight * 1.4) {
+            img.style.transform = 'scale(1.12) translateY(' + (y * 0.12) + 'px)';
+          }
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+    })();
+
+    (function () {
+      var img = document.querySelector('.about-photo-img');
+      if (!img) return;
+      var ticking = false;
+      function onScroll() {
+        if (ticking) return;
+        ticking = true;
+        requestAnimationFrame(function () {
+          var r = img.parentElement.getBoundingClientRect();
+          var vh = window.innerHeight;
+          if (r.top < vh && r.bottom > 0) {
+            var offset = (vh / 2 - (r.top + r.height / 2)) * 0.06;
+            img.style.transform = 'scale(1.12) translateY(' + offset.toFixed(1) + 'px)';
+          }
+          ticking = false;
+        });
+      }
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      onScroll();
+    })();
+
+    (function () {
+      var btns = document.querySelectorAll('[data-magnetic]');
+      if (!btns.length || !window.matchMedia('(hover: hover)').matches) return;
+      btns.forEach(function (btn) {
+        btn.addEventListener('mousemove', function (e) {
+          var r = btn.getBoundingClientRect();
+          var mx = e.clientX - r.left - r.width / 2;
+          var my = e.clientY - r.top - r.height / 2;
+          btn.style.transform = 'translate(' + (mx * 0.25) + 'px, ' + (my * 0.35) + 'px)';
+        });
+        btn.addEventListener('mouseleave', function () {
+          btn.style.transform = '';
+        });
+      });
+    })();
+
+    (function () {
+      var words = ['Data Enthusiast', 'Photographer', 'Videographer', 'Visual Storyteller'];
+      var el = document.getElementById('typedText');
+      if (!el) return;
+      var wi = 0, ci = 0, deleting = false;
+
+      function typeLoop() {
+        var word = words[wi];
+        ci = deleting ? ci - 1 : ci + 1;
+        el.textContent = word.slice(0, ci);
+        var speed = deleting ? 40 : 90;
+        if (!deleting && ci === word.length) {
+          speed = 1800;
+          deleting = true;
+        } else if (deleting && ci === 0) {
+          deleting = false;
+          wi = (wi + 1) % words.length;
+          speed = 400;
+        }
+        setTimeout(typeLoop, speed);
+      }
+      setTimeout(typeLoop, 800);
+    })();
+
+    (function () {
+      var items = document.querySelectorAll('.reveal');
+      if (!items.length) return;
+
+      function revealDone(el) {
+        el.classList.remove('reveal', 'in-view');
+        el.removeEventListener('transitionend', onEnd);
+      }
+      function onEnd(e) {
+        if (e.propertyName === 'opacity') {
+          revealDone(this);
+        }
+      }
+      function reduceMotion() {
+        return window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      }
+
+      function runCounters() {
+        document.querySelectorAll('.stat-num').forEach(function (el) {
+          if (el.dataset.done) return;
+          el.dataset.done = '1';
+          var target = parseInt(el.dataset.count || '0', 10);
+          var dur = 1400;
+          var start = null;
+          function tick(ts) {
+            if (!start) start = ts;
+            var p = Math.min((ts - start) / dur, 1);
+            var eased = 1 - Math.pow(1 - p, 3);
+            el.textContent = Math.round(target * eased);
+            if (p < 1) requestAnimationFrame(tick);
+            else el.textContent = target;
+          }
+          requestAnimationFrame(tick);
+        });
+      }
+
+      if (!('IntersectionObserver' in window) || reduceMotion()) {
+        items.forEach(revealDone);
+        runCounters();
+        return;
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            e.target.classList.add('in-view');
+            e.target.addEventListener('transitionend', onEnd);
+            io.unobserve(e.target);
+          }
+        });
+      }, { threshold: 0.15, rootMargin: '0px 0px -40px 0px' });
+      window._revealObs = io;
+      items.forEach(function (el) { io.observe(el); });
+
+      var ioCounter = new IntersectionObserver(function (entries) {
+        entries.forEach(function (e) {
+          if (e.isIntersecting) {
+            runCounters();
+            ioCounter.disconnect();
+          }
+        });
+      }, { threshold: 0.3 });
+      var statGrid = document.querySelector('.stats-grid');
+      if (statGrid) ioCounter.observe(statGrid);
+    })();
+
+  </script>
+  <script>
+    document.addEventListener('click', function (e) {
+      const ripple = document.createElement('span');
+      ripple.className = 'click-ripple';
+      ripple.style.left = e.clientX + 'px';
+      ripple.style.top = e.clientY + 'px';
+      document.body.appendChild(ripple);
+      ripple.addEventListener('animationend', () => ripple.remove());
+    }, true);
+  </script>
+
+  <script>
+    (function () {
+      var lb = document.getElementById('lightbox');
+      if (!lb) return;
+      var img = lb.querySelector('.lightbox-figure img');
+      var cap = lb.querySelector('.lightbox-figure figcaption');
+      var photos = Array.prototype.slice.call(document.querySelectorAll('.photo-thumb'));
+      var current = -1;
+
+      function open(index) {
+        if (index < 0 || index >= photos.length) return;
+        current = index;
+        var p = photos[current];
+        img.src = p.currentSrc || p.src;
+        img.alt = p.alt || '';
+        cap.textContent = p.alt || '';
+        lb.classList.add('open');
+        lb.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      }
+
+      function close() {
+        lb.classList.remove('open');
+        lb.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      }
+
+      function step(dir) {
+        var n = photos.length;
+        open((current + dir + n) % n);
+      }
+
+      photos.forEach(function (p) {
+        p.addEventListener('click', function () {
+          open(photos.indexOf(p));
+        });
+      });
+
+      lb.querySelector('.lightbox-close').addEventListener('click', close);
+      lb.querySelector('.lightbox-prev').addEventListener('click', function () { step(-1); });
+      lb.querySelector('.lightbox-next').addEventListener('click', function () { step(1); });
+
+      lb.addEventListener('click', function (e) {
+        if (e.target === lb) close();
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (!lb.classList.contains('open')) return;
+        if (e.key === 'Escape') close();
+        if (e.key === 'ArrowLeft') step(-1);
+        if (e.key === 'ArrowRight') step(1);
+      });
+    })();
+  </script>
+
+  <script src="supabase-loader.js"></script>
+
+  <div class="cert-viewer" id="certViewer" aria-hidden="true">
+    <div class="cert-viewer-backdrop"></div>
+    <div class="cert-viewer-container">
+      <div class="cert-viewer-header">
+        <span class="cert-viewer-title" id="certViewerTitle"></span>
+        <button class="cert-viewer-close" id="certViewerClose">&times;</button>
+      </div>
+      <div class="cert-viewer-body">
+        <iframe id="certViewerFrame" src="" title="Certificate Preview"></iframe>
+        <div class="cert-viewer-watermark">FOR PREVIEW ONLY</div>
+      </div>
+      <div class="cert-viewer-footer">
+        <span>Watermarked for preview — original file not included</span>
+        <a id="certViewerDownload" href="" download class="cert-viewer-dl">Download Original</a>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var viewer = document.getElementById('certViewer');
+      if (!viewer) return;
+      var frame = document.getElementById('certViewerFrame');
+      var titleEl = document.getElementById('certViewerTitle');
+      var closeBtn = document.getElementById('certViewerClose');
+      var backdrop = viewer.querySelector('.cert-viewer-backdrop');
+      var dlLink = document.getElementById('certViewerDownload');
+
+      window.openCertViewer = function (file, title) {
+        frame.src = file;
+        titleEl.textContent = title || 'Certificate';
+        dlLink.href = file;
+        viewer.classList.add('open');
+        viewer.setAttribute('aria-hidden', 'false');
+        document.body.style.overflow = 'hidden';
+      };
+
+      function closeCertViewer() {
+        viewer.classList.remove('open');
+        viewer.setAttribute('aria-hidden', 'true');
+        frame.src = '';
+        document.body.style.overflow = '';
+      }
+
+      closeBtn.addEventListener('click', closeCertViewer);
+      backdrop.addEventListener('click', closeCertViewer);
+      document.addEventListener('keydown', function (e) {
+        if (!viewer.classList.contains('open')) return;
+        if (e.key === 'Escape') closeCertViewer();
+      });
+    })();
+  </script>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" type="button" aria-label="Tutup">&times;</button>
+    <button class="lightbox-nav lightbox-prev" type="button" aria-label="Sebelumnya">&lsaquo;</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="">
+      <figcaption></figcaption>
+    </figure>
+    <button class="lightbox-nav lightbox-next" type="button" aria-label="Berikutnya">&rsaquo;</button>
+  </div>
+
+</body>
+
+</html>
